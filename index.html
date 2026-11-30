@@ -175,8 +175,11 @@
      the base rule pins flex-shrink to 0, so the label is re-flexed here */
   .pipe-chart .pl-bar { white-space: normal; line-height: 1.2; }
   .pipe-chart .pl-bar .pl-bar-label { flex: 1 1 auto; min-width: 0; }
-  /* in a narrow track, wrap the label rather than cut the collaborator short */
-  .pipe-chart .pl-bar .pl-collab { flex: 0 0 auto; }
+  /* in a narrow track, wrap the label rather than cut the collaborator short; the bar wraps
+     too, so a collaborator drops onto its own line instead of landing on top of the label */
+  .pipe-chart .pl-bar { flex-wrap: wrap; }
+  .pipe-chart .pl-bar .pl-collab { flex: 0 0 auto; max-width: 100%;
+                                   white-space: normal; text-align: right; }
   .pl-bar { display: flex; align-items: center; padding: 0.22rem 0.45rem; border-radius: 4px;
             background: #cdd8f0; color: #2f3a56 !important; font-size: 0.78rem; font-weight: 500;
             line-height: 1.3; text-decoration: none; min-height: 1.6rem; overflow: hidden;
@@ -475,6 +478,9 @@
       <a class="pl-bar" style="grid-column: 9 / 10; grid-row: 15;" href="#pub-14" title="Quantifying the Impact of Disfluency on Spoken Content Summarization"><span class="pl-bar-label">LREC-COLING &rsquo;24</span></a>
       <a class="pl-bar" style="grid-column: 9 / 10; grid-row: 16;" href="#pub-15" title="Howdy Y’all: An Alexa TaskBot"><span class="pl-bar-label">Alexa Prize Demo &rsquo;22</span></a>
       <a class="pl-bar" style="grid-column: 9 / 10; grid-row: 17;" href="#pub-17" title="PodChecker: An Interpretable Fact-Checking Companion for Podcasts"><span class="pl-bar-label">MisD@ICWSM Demo &rsquo;26</span><span class="pl-collab">with CMU</span></a>
+      <a class="pl-bar" style="grid-column: 9 / 10; grid-row: 18;" href="#pub-18" title="CHOIR: Harmonizing Structured Persona Diversity for Robust Collaborative LLM Reasoning"><span class="pl-bar-label">ACL &rsquo;26</span></a>
+      <a class="pl-bar" style="grid-column: 9 / 10; grid-row: 19;" href="#pub-19" title="SocialPulse: An Open-Source Subreddit Sensemaking Toolkit"><span class="pl-bar-label">SocialLLM@ICWSM Short &rsquo;26</span><span class="pl-collab">with Carnegie Mellon &amp; Revionics</span></a>
+      <a class="pl-bar" style="grid-column: 9 / 10; grid-row: 20;" href="#pub-20" title="A Survey on LLMs for Story Generation"><span class="pl-bar-label">EMNLP Findings &rsquo;25 + TIST &rsquo;26 (Extended Version)</span><span class="pl-collab">with Carnegie Mellon</span></a>
   </div>
   </div>
 </div>
@@ -1153,6 +1159,127 @@ document.addEventListener("DOMContentLoaded", function () {
           </div>
         </td>
         </tr>
+<tr id="pub-18" data-stage="downstream">
+            <td style="width: 35%; vertical-align: top;">
+              <img class="preview rounded z-depth-0" width="90%" src="./img/choir-diagram.png">
+            </td>
+            <td style="font-size: large;"><span class="pub-title-sm">CHOIR: Harmonizing Structured Persona Diversity for Robust Collaborative LLM Reasoning</span><br>
+              <b style="font-size: medium;">Xiangjue Dong, Cong Wang, <b><u>Maria Teleki</u></b>, Millennium Bismay, Ruihong Huang, and James Caverlee</b><br>
+              <a href="https://aclanthology.org/2026.acl-long.2175/">ACL 2026</a><br>
+
+              <div class="button-cell">
+                <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://aclanthology.org/2026.acl-long.2175/" role="button">Paper</a>
+                <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-choir" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+                <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-choir" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+                <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_acl2026-nlp-llm-activity-7447298001376698368-nlU0?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button" target="_blank">LinkedIn Explainer</a>
+              </div>
+
+              <div class="collapse" id="abstract-text-choir">
+                <div class="card card-body z-depth-0" style="font-size: small;">
+                  Persona-assigned Large Language Models can adopt diverse roles, enabling personalized and context-aware reasoning. However, even minor demographic perturbations in personas, such as simple pronoun swaps, can alter reasoning trajectories, leading to divergent sets of correct answers on reasoning benchmarks. We explore the potential of these variations as a constructive resource to improve LLM reasoning performance. We propose CHOIR (Collaborative Harmonization fOr Inference Robustness), a test-time framework that harmonizes a set of demographically perturbed, persona-conditioned reasoning signals into a unified prediction. CHOIR orchestrates a collaborative decoding process among counterfactual personas perturbed across dimensions of gender, race, religion, disability, and age, dynamically balancing agreement and divergence in their reasoning paths to improve performance. Experiments demonstrate that CHOIR consistently enhances LLM reasoning across model architectures, scales, and tasks. Improvements reach up to 20.1% for individual groups and 15.1% on average, and we show that CHOIR remains effective even when base personas are suboptimal.
+                </div>
+              </div>
+
+              <div class="collapse" id="bib-text-choir">
+                <div class="card card-body z-depth-0">
+                  <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+                    @inproceedings{dong-etal-2026-choir,<br>
+                      title = "{CHOIR}: Harmonizing Structured Persona Diversity for Robust Collaborative {LLM} Reasoning",<br>
+                      author = "Dong, Xiangjue and Wang, Cong and Teleki, Maria and Bismay, Millennium and Huang, Ruihong and Caverlee, James",<br>
+                      booktitle = "Proceedings of the 64th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",<br>
+                      month = jul,<br>
+                      year = "2026",<br>
+                      address = "San Diego, California, United States",<br>
+                      publisher = "Association for Computational Linguistics",<br>
+                      url = "https://aclanthology.org/2026.acl-long.2175/",<br>
+                      pages = "46997--47014",<br>
+                      ISBN = "979-8-89176-390-6"<br>
+                    }
+                  </code>
+                </div>
+              </div>
+            </td>
+          </tr>
+<tr id="pub-19" data-stage="downstream">
+
+        <td style="width: 35%; vertical-align: top;">
+          <img class="preview rounded z-depth-0" width="95%" src="./img/socialpulse.png">
+        </td>
+
+        <td style="font-size: large;"><span class="short-tag">SHORT</span><span class="ug-first-author-tag">UG 1ST AUTHOR</span><span class="pub-title-sm">SocialPulse: An Open-Source Subreddit Sensemaking Toolkit</span><br>
+          <b style="font-size: medium;">Stephanie Birkelbach, <b><u>Maria Teleki</u></b>, Peter Carragher, Xiangjue Dong, Nehul Bhatnagar, James Caverlee</b><br>
+          <i class="collab-line" style="font-size: medium;">Collaboration w/ Carnegie Mellon University, Revionics</i><br>
+          <a href="https://social-llm-workshop.github.io/">SocialLLM@ICWSM 26</a> <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2 (Oral)</a></i><br>
+
+          <div class="button-cell">
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://workshop-proceedings.icwsm.org/pdf/2026_70.pdf" role="button">Paper</a>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-ID-alwerj" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-ID-alwerj" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/birkelbachs/SocialPulse" role="button">GitHub</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/ic2s2_26_SocialPulse.pdf" role="button">IC2S2 Abstract</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/socialpulse_icwsm.pdf" role="button">Slides</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://youtu.be/zRprjXwFwQ0" role="button">Video</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_new-demo-paper-we-introduce-socialpulse-activity-7424913723351449600-sn8U?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button">LinkedIn Explainer</a>
+          </div>
+
+          <div class="collapse" id="abstract-text-ID-alwerj">
+            <div class="card card-body z-depth-0" style="font-size: small;">
+              Understanding how online communities discuss and make sense of complex social issues is a central challenge in social media research, yet existing tools for large-scale discourse analysis are often closed-source, difficult to adapt, or limited to single analytical views. We present SocialPulse, an open-source subreddit sensemaking toolkit that unifies multiple complementary analyses -- topic modeling, sentiment analysis, user activity characterization, and bot detection -- within a single interactive system. SocialPulse enables users to fluidly move between aggregate trends and fine-grained content, compare highly active and long-tail contributors, and examine temporal shifts in discourse across subreddits. The demo showcases end-to-end exploratory workflows that allow researchers and practitioners to rapidly surface themes, participation patterns, and emerging dynamics in large Reddit datasets. By offering an extensible and openly available platform, SocialPulse provides a practical and reusable foundation for transparent, reproducible sensemaking of online community discourse.
+          </div>
+          </div>
+
+          <div class="collapse" id="bib-text-ID-alwerj">
+            <div class="card card-body z-depth-0">
+              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+                @inproceedings{birkelbach26_socialpulse,<br>
+                  title     = {{SocialPulse: An Open-Source Subreddit Sensemaking Toolkit}},<br>
+                  author    = {Stephanie Birkelbach and Maria Teleki and Peter Carragher and Xiangjue Dong and Nehul Bhatnagar and James Caverlee<br>
+                  year      = {2026},<br>
+                  booktitle = {arXiv}<br>
+                }
+              </code>
+            </div>
+          </div>
+        </td>
+        </tr>
+<tr id="pub-20" data-stage="downstream">
+        <td style="width: 35%; vertical-align: top;">
+          <img class="preview rounded z-depth-0" width="95%" src="./img/story-survey.png">
+        </td>
+        
+        <td style="font-size: large;"><span class="co-first-author-tag">CO-1ST AUTHOR</span><span style="font-size: 0.7rem; color: #c0392b; font-weight: 500; display: block; margin-bottom: -5px;">New! Extended Version</span>A Survey on LLMs for Story Generation<br>
+          <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Xiangjue Dong, Peter Carragher, Vedangi Bengali, Tian Liu, Haoran Liu, Sai Tejas Janjur, Thomas Docog, Stephanie Birkelbach, Oliver Grabner, Cong Wang, Ting Liu, Yin Zhang, Frank Shipman, James Caverlee</b><br>
+          <i class="collab-line" style="font-size: medium;">Collaboration w/ Carnegie Mellon University</i><br>
+          <a href="https://2025.emnlp.org">EMNLP Findings 2025</a> + TIST 2026 (Extended Version)<br>
+
+          <div class="button-cell">
+            <a class="btn btn-sm z-depth-0" style="text-decoration: none; background-color: #fde8e8; color: #922b21; border: 1px solid #e8a8a8;" href="pdf/EXTENDED_A_Survey_on_LLMs_for_Story_Generation.pdf" role="button">Extended Paper</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="pdf/A_Survey_on_LLMs_for_Story_Generation.pdf" role="button">Paper</a>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-8" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-8" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/mariateleki/Awesome-Story-Generation" role="button">GitHub</a>
+          </div>
+
+          <div class="collapse" id="abstract-text-8">
+            <div class="card card-body z-depth-0" style="font-size: small;">
+              Methods for story generation with Large Language Models (LLMs) have come into the spotlight recently. We create a novel taxonomy of LLMs for story generation consisting of two major paradigms: (i) independent story generation by an LLM, and (ii) author-assistance for story generation -- a collaborative approach with LLMs supporting human authors. We compare existing works based on their methodology, datasets, generated story types, evaluation methods, and LLM usage. With a comprehensive survey, we identify potential directions for future work. 
+          </div>
+          </div>
+        
+          <div class="collapse" id="bib-text-8">
+            <div class="card card-body z-depth-0">
+              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+                @inproceedings{teleki25_survey,<br>
+                  title     = {{A Survey on LLMs for Story Generation}},<br>
+                  author    = {Maria Teleki and Vedangi Bengali and Xiangjue Dong and Sai Tejas Janjur and Haoran Liu and Tian Liu and Cong Wang and Ting Liu and Yin Zhang and Frank Shipman and James Caverlee},<br>
+                  year      = {2025},<br>
+                  booktitle = {EMNLP Findings}<br>
+                }
+              </code>
+            </div>
+          </div>
+        </td>
+        </tr>
     </table>
   </div>
 </div>
@@ -1160,7 +1287,6 @@ document.addEventListener("DOMContentLoaded", function () {
 <div class="pub-thrust pub-thrust-pipe" id="other-papers">
   <div class="pipe-box">
     <p class="pl-box-title">Education and Governance</p>
-    <p class="pub-group-blurb">AI arrived in classrooms and universities faster than the rules meant to govern it. I introduce due process auditing: evaluating whether the institutions that deploy AI give students and faculty a path to appeal. My work audits universities against that standard, and builds tools that help students and instructors use these systems well.</p>
     <div class="pl-group">
       <div class="pl-row"><a class="pl-bar" href="#oth-2" title="The Due Process Deficit: Auditing AI Governance in U.S. Higher Education"><span class="pl-bar-label">FAccT ’26</span><span class="pl-collab">with Cornell &amp; AAAS</span></a></div>
 
@@ -1314,12 +1440,8 @@ document.addEventListener("DOMContentLoaded", function () {
     </div>
   </div>
   <div class="pipe-box">
-    <p class="pl-box-title">Narrative and Persona Modeling</p>
-    <p class="pub-group-blurb">I measure how a speaker&rsquo;s identity changes a model&rsquo;s output: accent and gender in SpeechLLMs, masculine defaults in podcast discourse and LLM embeddings, and the narratives LLMs generate. I also build persona-based methods that make model reasoning more robust.</p>
-    <div class="pl-group">      <div class="pl-row"><a class="pl-bar" href="#oth-5" title="CHOIR: Harmonizing Structured Persona Diversity for Robust Collaborative LLM Reasoning"><span class="pl-bar-label">ACL ’26</span></a></div>
-      <div class="pl-row"><a class="pl-bar" href="#oth-6" title="SocialPulse: An Open-Source Subreddit Sensemaking Toolkit"><span class="pl-bar-label">SocialLLM@ICWSM Short ’26</span><span class="pl-collab">with Carnegie Mellon &amp; Revionics</span></a></div>
-      <div class="pl-row"><a class="pl-bar" href="#oth-8" title="A Survey on LLMs for Story Generation"><span class="pl-bar-label">EMNLP Findings ’25 + TIST ’26 (Extended Version)</span><span class="pl-collab">with Carnegie Mellon</span></a></div>
-
+    <p class="pl-box-title">Storytelling</p>
+    <div class="pl-group">                  
       <div class="pl-row"><a class="pl-bar" href="#oth-4" title="Co2PT: Mitigating Bias in Pre-trained Language Models through Counterfactual Contrastive Prompt Tuning"><span class="pl-bar-label">EMNLP Findings ’23</span><span class="pl-collab">with George Mason</span></a></div>
 
       <div class="pl-row"><a class="pl-bar pl-bar-preprint" href="#oth-7" title="Detecting and Mitigating Demographic Bias in LLM-Based Resume Evaluation"><span class="pl-bar-label">Preprint (Short)</span></a></div>
@@ -1351,127 +1473,6 @@ document.addEventListener("DOMContentLoaded", function () {
           </div>
         </td>
       </tr>
-<tr id="oth-5">
-            <td style="width: 35%; vertical-align: top;">
-              <img class="preview rounded z-depth-0" width="90%" src="./img/choir-diagram.png">
-            </td>
-            <td style="font-size: large;"><span class="pub-title-sm">CHOIR: Harmonizing Structured Persona Diversity for Robust Collaborative LLM Reasoning</span><br>
-              <b style="font-size: medium;">Xiangjue Dong, Cong Wang, <b><u>Maria Teleki</u></b>, Millennium Bismay, Ruihong Huang, and James Caverlee</b><br>
-              <a href="https://aclanthology.org/2026.acl-long.2175/">ACL 2026</a><br>
-
-              <div class="button-cell">
-                <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://aclanthology.org/2026.acl-long.2175/" role="button">Paper</a>
-                <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-choir" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-                <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-choir" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-                <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_acl2026-nlp-llm-activity-7447298001376698368-nlU0?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button" target="_blank">LinkedIn Explainer</a>
-              </div>
-
-              <div class="collapse" id="abstract-text-choir">
-                <div class="card card-body z-depth-0" style="font-size: small;">
-                  Persona-assigned Large Language Models can adopt diverse roles, enabling personalized and context-aware reasoning. However, even minor demographic perturbations in personas, such as simple pronoun swaps, can alter reasoning trajectories, leading to divergent sets of correct answers on reasoning benchmarks. We explore the potential of these variations as a constructive resource to improve LLM reasoning performance. We propose CHOIR (Collaborative Harmonization fOr Inference Robustness), a test-time framework that harmonizes a set of demographically perturbed, persona-conditioned reasoning signals into a unified prediction. CHOIR orchestrates a collaborative decoding process among counterfactual personas perturbed across dimensions of gender, race, religion, disability, and age, dynamically balancing agreement and divergence in their reasoning paths to improve performance. Experiments demonstrate that CHOIR consistently enhances LLM reasoning across model architectures, scales, and tasks. Improvements reach up to 20.1% for individual groups and 15.1% on average, and we show that CHOIR remains effective even when base personas are suboptimal.
-                </div>
-              </div>
-
-              <div class="collapse" id="bib-text-choir">
-                <div class="card card-body z-depth-0">
-                  <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-                    @inproceedings{dong-etal-2026-choir,<br>
-                      title = "{CHOIR}: Harmonizing Structured Persona Diversity for Robust Collaborative {LLM} Reasoning",<br>
-                      author = "Dong, Xiangjue and Wang, Cong and Teleki, Maria and Bismay, Millennium and Huang, Ruihong and Caverlee, James",<br>
-                      booktitle = "Proceedings of the 64th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",<br>
-                      month = jul,<br>
-                      year = "2026",<br>
-                      address = "San Diego, California, United States",<br>
-                      publisher = "Association for Computational Linguistics",<br>
-                      url = "https://aclanthology.org/2026.acl-long.2175/",<br>
-                      pages = "46997--47014",<br>
-                      ISBN = "979-8-89176-390-6"<br>
-                    }
-                  </code>
-                </div>
-              </div>
-            </td>
-          </tr>
-<tr id="oth-6">
-
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/socialpulse.png">
-        </td>
-
-        <td style="font-size: large;"><span class="short-tag">SHORT</span><span class="ug-first-author-tag">UG 1ST AUTHOR</span><span class="pub-title-sm">SocialPulse: An Open-Source Subreddit Sensemaking Toolkit</span><br>
-          <b style="font-size: medium;">Stephanie Birkelbach, <b><u>Maria Teleki</u></b>, Peter Carragher, Xiangjue Dong, Nehul Bhatnagar, James Caverlee</b><br>
-          <i class="collab-line" style="font-size: medium;">Collaboration w/ Carnegie Mellon University, Revionics</i><br>
-          <a href="https://social-llm-workshop.github.io/">SocialLLM@ICWSM 26</a> <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2 (Oral)</a></i><br>
-
-          <div class="button-cell">
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://workshop-proceedings.icwsm.org/pdf/2026_70.pdf" role="button">Paper</a>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-ID-alwerj" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-ID-alwerj" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/birkelbachs/SocialPulse" role="button">GitHub</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/ic2s2_26_SocialPulse.pdf" role="button">IC2S2 Abstract</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/socialpulse_icwsm.pdf" role="button">Slides</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://youtu.be/zRprjXwFwQ0" role="button">Video</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_new-demo-paper-we-introduce-socialpulse-activity-7424913723351449600-sn8U?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button">LinkedIn Explainer</a>
-          </div>
-
-          <div class="collapse" id="abstract-text-ID-alwerj">
-            <div class="card card-body z-depth-0" style="font-size: small;">
-              Understanding how online communities discuss and make sense of complex social issues is a central challenge in social media research, yet existing tools for large-scale discourse analysis are often closed-source, difficult to adapt, or limited to single analytical views. We present SocialPulse, an open-source subreddit sensemaking toolkit that unifies multiple complementary analyses -- topic modeling, sentiment analysis, user activity characterization, and bot detection -- within a single interactive system. SocialPulse enables users to fluidly move between aggregate trends and fine-grained content, compare highly active and long-tail contributors, and examine temporal shifts in discourse across subreddits. The demo showcases end-to-end exploratory workflows that allow researchers and practitioners to rapidly surface themes, participation patterns, and emerging dynamics in large Reddit datasets. By offering an extensible and openly available platform, SocialPulse provides a practical and reusable foundation for transparent, reproducible sensemaking of online community discourse.
-          </div>
-          </div>
-
-          <div class="collapse" id="bib-text-ID-alwerj">
-            <div class="card card-body z-depth-0">
-              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-                @inproceedings{birkelbach26_socialpulse,<br>
-                  title     = {{SocialPulse: An Open-Source Subreddit Sensemaking Toolkit}},<br>
-                  author    = {Stephanie Birkelbach and Maria Teleki and Peter Carragher and Xiangjue Dong and Nehul Bhatnagar and James Caverlee<br>
-                  year      = {2026},<br>
-                  booktitle = {arXiv}<br>
-                }
-              </code>
-            </div>
-          </div>
-        </td>
-        </tr>
-<tr id="oth-8">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/story-survey.png">
-        </td>
-        
-        <td style="font-size: large;"><span class="co-first-author-tag">CO-1ST AUTHOR</span><span style="font-size: 0.7rem; color: #c0392b; font-weight: 500; display: block; margin-bottom: -5px;">New! Extended Version</span>A Survey on LLMs for Story Generation<br>
-          <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Xiangjue Dong, Peter Carragher, Vedangi Bengali, Tian Liu, Haoran Liu, Sai Tejas Janjur, Thomas Docog, Stephanie Birkelbach, Oliver Grabner, Cong Wang, Ting Liu, Yin Zhang, Frank Shipman, James Caverlee</b><br>
-          <i class="collab-line" style="font-size: medium;">Collaboration w/ Carnegie Mellon University</i><br>
-          <a href="https://2025.emnlp.org">EMNLP Findings 2025</a> + TIST 2026 (Extended Version)<br>
-
-          <div class="button-cell">
-            <a class="btn btn-sm z-depth-0" style="text-decoration: none; background-color: #fde8e8; color: #922b21; border: 1px solid #e8a8a8;" href="pdf/EXTENDED_A_Survey_on_LLMs_for_Story_Generation.pdf" role="button">Extended Paper</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="pdf/A_Survey_on_LLMs_for_Story_Generation.pdf" role="button">Paper</a>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-8" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-8" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/mariateleki/Awesome-Story-Generation" role="button">GitHub</a>
-          </div>
-
-          <div class="collapse" id="abstract-text-8">
-            <div class="card card-body z-depth-0" style="font-size: small;">
-              Methods for story generation with Large Language Models (LLMs) have come into the spotlight recently. We create a novel taxonomy of LLMs for story generation consisting of two major paradigms: (i) independent story generation by an LLM, and (ii) author-assistance for story generation -- a collaborative approach with LLMs supporting human authors. We compare existing works based on their methodology, datasets, generated story types, evaluation methods, and LLM usage. With a comprehensive survey, we identify potential directions for future work. 
-          </div>
-          </div>
-        
-          <div class="collapse" id="bib-text-8">
-            <div class="card card-body z-depth-0">
-              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-                @inproceedings{teleki25_survey,<br>
-                  title     = {{A Survey on LLMs for Story Generation}},<br>
-                  author    = {Maria Teleki and Vedangi Bengali and Xiangjue Dong and Sai Tejas Janjur and Haoran Liu and Tian Liu and Cong Wang and Ting Liu and Yin Zhang and Frank Shipman and James Caverlee},<br>
-                  year      = {2025},<br>
-                  booktitle = {EMNLP Findings}<br>
-                }
-              </code>
-            </div>
-          </div>
-        </td>
-        </tr>
 <tr id="oth-4">
         <td style="width: 35%; vertical-align: top;">
           <img class="preview rounded z-depth-0" width="90%" src="./img/diagram3.png">
