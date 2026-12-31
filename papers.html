@@ -254,6 +254,80 @@
   .papers-more { margin: 0.9rem 0 0; font-size: 0.92rem; font-weight: 500; }
   .papers-more a { color: #9B6FD6; }
   .papers-more a:hover { color: #6c5b7b; }
+
+  /* ---- papers: filter bar ---- */
+  .f-bar { margin: 0.9rem 0 1.6rem; }
+  .f-line-search { margin: 0 0 0.5rem; }
+  .f-line-search .f-search { flex: 1 1 100%; max-width: none; }
+  .f-label-topic { align-self: center; margin-right: 0.15rem; }
+  .f-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0.7rem;
+             background: #f7f6fa; border: 1px solid rgba(108,91,123,0.14); border-radius: 10px; }
+  .f-pill { border: 1px solid rgba(108,91,123,0.22); background: #fff; color: #3c3350;
+            border-radius: 7px; padding: 0.3rem 0.6rem; font-size: 0.84rem; font-weight: 500;
+            line-height: 1.2; cursor: pointer; transition: background .12s, border-color .12s; }
+  .f-pill:hover { background: #f1ecf9; border-color: rgba(108,91,123,0.4); }
+  .f-pill.is-on { background: #6c5b7b; border-color: #6c5b7b; color: #fff; }
+  .f-n { opacity: 0.6; font-weight: 400; margin-left: 0.15rem; }
+  .f-pill.is-on .f-n { opacity: 0.75; }
+  .f-line { display: flex; flex-wrap: wrap; align-items: center; gap: 0.55rem; margin-top: 0.6rem; }
+  .f-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em;
+             text-transform: uppercase; color: #9a9aa2; }
+  .f-search { flex: 1 1 15rem; min-width: 0; max-width: 22rem; font-size: 0.85rem;
+              padding: 0.3rem 0.55rem; border: 1px solid rgba(108,91,123,0.25); border-radius: 7px; }
+  .f-check { font-size: 0.78rem; font-weight: 500; color: #4a4a55; margin: 0;
+             padding: 0.26rem 0.5rem; border: 1px solid rgba(108,91,123,0.2);
+             border-radius: 7px; cursor: pointer; user-select: none; }
+  .f-check:hover { background: #f7f6fa; }
+  .f-check input { margin-right: 0.3rem; vertical-align: -1px; }
+  .f-clear { border: 0; background: none; color: #9B6FD6; font-size: 0.8rem;
+             font-weight: 500; cursor: pointer; padding: 0.26rem 0.2rem; }
+  .f-clear:hover { color: #6c5b7b; text-decoration: underline; }
+  .f-line-end { justify-content: flex-end; gap: 0.75rem; margin-top: 0.35rem; }
+  .f-count { margin-left: 0; font-size: 0.8rem; color: #9a9aa2; white-space: nowrap; }
+  .f-line-role { padding-top: 0.1rem; }
+  .f-label-mentor { color: #1f5b63; }
+  .f-check-role { border-color: rgba(31,91,99,0.35); background: #f2fafb; color: #1f5b63; }
+  .f-check-role:hover { background: #e4f4f6; }
+  .f-empty { margin: 2rem 0; color: #9a9aa2; font-size: 0.95rem; }
+
+  /* ---- papers: entries ---- */
+  .pub-year { font-size: 1rem; font-weight: 700; color: #6c5b7b; letter-spacing: 0.04em;
+              margin: 1.7rem 0 0.1rem; padding-bottom: 0.25rem;
+              border-bottom: 1px solid rgba(108,91,123,0.16); }
+  .pub-item { padding: 0.8rem 0 0.7rem; border-bottom: 1px solid rgba(0,0,0,0.055);
+              font-size: 0.86rem; line-height: 1.45; }
+  .pub-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 0.35rem; }
+  .p-tag { font-size: 0.64rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+           padding: 0.14rem 0.42rem; border-radius: 4px; border: 0; line-height: 1.3; }
+  .p-type            { background: #efecf5; color: #5d4e73; }
+  .p-type-journal    { background: #e3ecfb; color: #2f4d80; }
+  .p-type-survey     { background: #e4f3ea; color: #2d5c3f; }
+  .p-type-position   { background: #fae6ef; color: #7d2d51; }
+  .p-fmt             { background: #f2f2f4; color: #76767f; }
+  /* mentoring and authorship read first: warm fill, darker than the rest */
+  .p-role            { background: #d9eef1; color: #1d5a62; }
+  .p-role-ug, .p-role-ms { background: #bfe3e8; color: #13464e; }
+  .p-topic { background: #ece7f7; color: #4f3f73; padding: 0.14rem 0.42rem;
+             letter-spacing: 0.08em; cursor: pointer; }
+  .p-topic:hover { background: #ded5f1; color: #3b2d5c; }
+  .pub-title { font-size: 1rem; font-weight: 600; color: #1f1f28;
+               margin: 0 0 0.15rem; line-height: 1.3; }
+  .pub-item b[style*="font-size: medium"] { font-size: 0.82rem !important;
+                                            font-weight: 400 !important; color: #555; }
+  .pub-item .collab-line { font-size: 0.75rem !important; font-style: normal;
+                           font-weight: 500; color: #9a9aa2; }
+  .pub-item .presented-at { font-size: 0.75rem !important; color: #9a9aa2; }
+  .pub-item img.preview { display: none; }
+  .pub-item .btn-sm { font-size: 0.68rem; padding: 0.16rem 0.5rem; line-height: 1.5;
+                      letter-spacing: 0.02em; }
+  .pub-item .button-cell { font-size: 0.8rem; font-weight: 400; margin-top: 0.3rem; }
+  .pub-item .card-body { font-size: 0.8rem !important; }
+  .pub-item > div[style*="height:5px"] { display: none; }
+
+  @media (max-width: 700px) {
+    .f-count { margin-left: 0; }
+    .f-search { flex: 1 1 100%; max-width: none; }
+  }
 </style>
 </head>
 <body class="fixed-top-nav">
@@ -293,143 +367,256 @@
 
   <header class="papers-head">
     <h1 class="post-title">Papers</h1>
-    <p class="papers-sub">Every paper, grouped by theme and newest first. For selected work, see the <a href="./index.html#publications_id">homepage</a>; for the complete record, my <a href="./pdf/Maria_Teleki_CV.pdf" target="_blank">CV</a> or <a href="https://scholar.google.com/citations?hl=en&amp;user=aImLrNcAAAAJ" rel="external nofollow noopener noreferrer" target="_blank">Google Scholar</a>.</p>
+    <p class="papers-sub">For selected work see the <a href="./index.html#publications_id">homepage</a>; also on my <a href="./pdf/Maria_Teleki_CV.pdf" target="_blank">CV</a> and <a href="https://scholar.google.com/citations?hl=en&amp;user=aImLrNcAAAAJ" rel="external nofollow noopener noreferrer" target="_blank">Google Scholar</a>. I&rsquo;ve linked all the code and data, posters, slides, videos, and bib entries for each paper here!</p>
   </header>
 
-<h2 class="papers-theme">Across the Speech Pipeline</h2>
-<div class="pub-list">
-  <p class="pub-group-head">2026</p>
-  <table class="table table-borderless table-sm">
-<tr id="pub-1" data-stage="asr speechllm llm tts downstream">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/cross-community-2.png">
-        </td>
-        <td style="font-size: large;"><span class="co-first-author-tag">CO-1ST AUTHOR</span><span class="preprint-tag">PREPRINT</span>A Cross-Community Agenda for Speech AI<br>
-          <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Kimi V. Wenzel, Anna Seo Gyeong Choi, Tobias Weinberg, Shree Harsha Bokkahalli Satish, Stephanny Sanchez, Belu Ticona, Ariadna Sanchez, Yash Sonkar, Aarti Mathur, Christoph Minixhofer, Abraham Glasser, Raja Kushalnagar, James Caverlee, Minha Lee, Shaomei Wu, Alyssa Hillary Zisk, Éva Székely, Dylan Gaines, Angelika Seeschaaf Veres, Seray Ibrahim, Nicholas Cummins, Allison Koenecke</b><br>
-          <i class="collab-line" style="font-size: medium; line-height: 1.35; display: block;">Collaboration w/ Carnegie Mellon University, Cornell University, Cornell Tech, KTH Royal Institute of Technology, University of Alberta, George Mason University, University of Edinburgh, IIIT Hyderabad, Chegg Inc., Deepgram, Gallaudet University, Eindhoven University of Technology, AImpower.org, AssistiveWare, Kennesaw State University, OCAD University, King's College London</i>
-          <div class="button-cell">
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/CrossCommunityAgenda.pdf" role="button">Paper</a>
-          </div>
-        </td>
-      </tr>
-<tr id="pub-6" data-stage="asr">
-      <td style="width: 35%; vertical-align: top;">
-        <img class="preview rounded z-depth-0" width="95%" src="./img/speechspec2.png">
-      </td>
+  <div class="f-bar">
+    <div class="f-line f-line-search"><input type="search" id="f-search" class="f-search" placeholder="Search titles, authors &amp; venues" aria-label="Search papers"></div>
+    <div class="f-pills"><span class="f-label f-label-topic">Topic</span><button class="f-pill is-on" data-topic="all">All <span class="f-n">25</span></button><button class="f-pill" data-topic="disfluency">Disfluency &amp; Paralinguistics <span class="f-n">7</span></button><button class="f-pill" data-topic="asr">ASR&rarr;LLM&rarr;STT &amp; SpeechLLMs <span class="f-n">8</span></button><button class="f-pill" data-topic="bias">Bias/Fairness, Personas, &amp; Social Reasoning <span class="f-n">8</span></button><button class="f-pill" data-topic="media">Social Media <span class="f-n">3</span></button><button class="f-pill" data-topic="governance">AI Governance <span class="f-n">2</span></button><button class="f-pill" data-topic="education">Education <span class="f-n">3</span></button><button class="f-pill" data-topic="storytelling">Generative Storytelling <span class="f-n">2</span></button></div>
+    <div class="f-line">
+      <span class="f-label">Type</span><label class="f-check"><input type="checkbox" data-type="preprint"> Preprint <span class="f-n">7</span></label><label class="f-check"><input type="checkbox" data-type="journal"> Journal <span class="f-n">2</span></label><label class="f-check"><input type="checkbox" data-type="conference"> Conference <span class="f-n">13</span></label><label class="f-check"><input type="checkbox" data-type="workshop"> Workshop <span class="f-n">3</span></label>
+      <label class="f-check"><input type="checkbox" data-type="survey"> Survey <span class="f-n">2</span></label><label class="f-check"><input type="checkbox" data-type="position"> Position Paper <span class="f-n">1</span></label>
+    </div>
+    <div class="f-line f-line-role">
+      <span class="f-label f-label-mentor">Mentorship</span><label class="f-check f-check-role"><input type="checkbox" data-role="ug"> Mentee 1st author (UG) <span class="f-n">4</span></label><label class="f-check f-check-role"><input type="checkbox" data-role="ms"> Mentee 1st author (MS) <span class="f-n">2</span></label>
+    </div>
+    <div class="f-line f-line-end">
+      <button id="f-clear" class="f-clear" hidden>Clear all</button>
+      <span id="f-count" class="f-count">25 papers</span>
+    </div>
+  </div>
 
-      <td class="button-cell" style="font-size: large;"><span class="co-first-author-tag">CO-1ST AUTHOR</span><span class="preprint-tag">PREPRINT</span>SpeechSpectrum: A Linguistic Fidelity Spectrum for Accountable Speech-to-Text<br>
-        <b style="font-size: medium;"><b><u>Maria Teleki</u></b>*, Anna Seo Gyeong Choi*, Miguel del Rio, Corey Miller<sup>†</sup>, James Caverlee<sup>†</sup>,<br>Allison Koenecke<sup>†</sup></b><br>
-        <i class="collab-line" style="font-size: medium;">Collaboration w/ Cornell University, RevAI</i><br>
-        <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2</a>, <a href="https://speechai4all.org/">SpeechAI4All@CHI '26</a></i><br>
-        <div style="height:5px;"></div>
-        <div class="button-cell">
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/2026SpeechSpectrum.pdf" role="button">Paper</a>
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/2026IC2S2_SpeechSpectrum.pdf" role="button">IC2S2 Abstract</a>
-          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-speechspectrum" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-speechspectrum" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/CHI-SpeechSpectrum-Poster.pdf" role="button">Poster</a>
-        </div>
-
-        <div class="collapse" id="abstract-text-speechspectrum">
-          <div class="card card-body z-depth-0" style="font-size: small;">
-            Speech-to-text (STT) systems are increasingly embedded in everyday technologies, yet they largely continue to treat transcription as a technical problem of accuracy, assuming a single "correct" representation of speech. This overlooks that speech can be transcribed in multiple legitimate ways, and that different contexts demand different balances of fidelity, conciseness, and emphasis. We contribute SpeechSpectrum, a framework reconceptualizing STT as cross-modal translation along a continuum of representational fidelity that makes these representational decisions explicit and user-controllable. Through theoretical analysis and empirical investigation, we show that existing STT systems already impose spectrum-based choices without user input, indicating the normative significance of who controls transcription outcomes. Our user study (N=52) demonstrates that granting users explicit control over transcript representation improves task support, while a comparative study shows that large language models fail to capture the diversity and context-sensitivity of human preferences. We derive implications and recommendations for building STT systems that prioritize user agency in representational decisions, and release open-source code – including the speechspectrum Python package – and a prototype to support future research. Our work positions control over transcription fidelity as a core site of user agency in speech technologies, and shows that system-imposed defaults constitute an accountability gap.
-          </div>
-        </div>
-
-        <div class="collapse" id="bib-text-speechspectrum">
-          <div class="card card-body z-depth-0">
-            <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-              @inproceedings{choi26_speechspectrum,<br>
-                title     = {SpeechSpectrum: A Linguistic Fidelity Spectrum for Accountable<br>Speech-to-Text},<br>
-                author    = {Anna Seo Gyeong Choi and Maria Teleki and Miguel del Rio and James Caverlee and Corey Miller and Allison Koenecke},<br>
-                year      = {2026},<br>
-                booktitle = {Preprint}<br>
-              }
-            </code>
-          </div>
-        </div>
-      </td>
-      </tr>
-<tr id="pub-7" data-stage="asr">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/werrange.png">
-        </td>
-
-        <td style="font-size: large;"><span class="preprint-tag">PREPRINT</span>Beyond Single Ground Truth: Reference Monism as Epistemic Injustice in ASR Evaluation<br>
-          <b style="font-size: medium;">Anna Seo Gyeong Choi, <b><u>Maria Teleki</u></b>, James Caverlee, Miguel del Rio<sup>†</sup>, Corey Miller<sup>†</sup>, Hoon Choi<sup>†</sup></b><br>
-          <i class="collab-line" style="font-size: medium;">Collaboration w/ Cornell University, RevAI, Kangwon National University</i><br>
-          <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2</a></i><br>
+  <h2 class="pub-year" data-year="2027">2027</h2>
+  <article class="pub-item" id="pub-2" data-year="2027" data-type="journal" data-role="cofirst" data-topics="disfluency asr">
+    <div class="pub-tags"><span class="p-tag p-type p-type-journal">Journal</span><button class="p-tag p-topic" data-topic="disfluency">Disfluency &amp; Paralinguistics</button><button class="p-tag p-topic" data-topic="asr">ASR&rarr;LLM&rarr;STT &amp; SpeechLLMs</button></div>
+    <p class="pub-title">The Role of Disfluencies in Speech Translation</p>
+    <b style="font-size: medium;"><b><u>Maria Teleki</u></b>*, Maike Züfle*, Fabian Retkowski, Vilém Zouhar, Oliver Grabner, Alexander Waibel, James Caverlee, Jan Niehues</b><br>
+          <i class="collab-line" style="font-size: medium;">Collaboration w/ Karlsruhe Institute of Technology, ETH Zürich</i><br>
+          <a href="https://transacl.org/">TACL</a> 2027<br>
           <div style="height:5px;"></div>
           <div class="button-cell">
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://arxiv.org/pdf/2605.07084" role="button">Paper</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/2026IC2S2_WERrange.pdf" role="button">IC2S2 Abstract</a>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-werrange" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-werrange" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://arxiv.org/pdf/2608.02138" role="button">Paper</a>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-uh-mazing" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-uh-mazing" aria-expanded="false" aria-controls="collapseExample">Bib</button>
           </div>
 
-          <div class="collapse" id="abstract-text-werrange">
+          <div class="collapse" id="abstract-text-uh-mazing">
             <div class="card card-body z-depth-0" style="font-size: small;">
-              Automatic speech recognition (ASR) evaluation compares system output to ground truth transcripts, with Word Error Rate (WER) quantifying the distance between them. But ground truth transcripts are not discovered – they are produced by human annotators following conventions that encode normative assumptions about which speech features matter. Different conventions (verbatim, non-verbatim, legal) produce different transcripts of identical speech and judge the same ASR output differently. This paper argues that reference monism – enforcing a single transcription convention as ground truth – commits epistemic injustice. Speakers with aphasia, whose speech includes clinically meaningful disfluencies, are systematically disadvantaged when evaluated against "clean" references that treat those disfluencies as errors. The harm is not merely differential performance, but that evaluative infrastructure lacks interpretive resources to recognize their contributions as legitimate. We develop a philosophical framework introducing the hermeneutical gap, formalize Epistemic Injustice Distance (EID) to measure reference monism's cost, and demonstrate empirically using AphasiaBank that WER varies depending on which convention defines ground truth. We propose WER-Range: reporting performance across legitimate conventions rather than assuming a single correct answer.
+              Current speech translation systems, including SpeechLLMs, are trained on cleaned text and tend to strip disfluencies like filled pauses and false starts rather than translate them. We show this comes at a cost: disfluencies carry meaning that gets lost when speech is cleaned up. To study this systematically, we introduce Uh-Mazing, a benchmark of human-translated, disfluency-annotated Switchboard speech covering English into eight target languages. Across these languages and several architectures, we find that false starts and self-repairs, not filled pauses or discourse markers, drive most of the translation-quality loss, and that models which fail to preserve a disfluency tend to omit it rather than mistranslate it. We show inference-time decoding can mitigate this without retraining, and release the benchmark and code.
             </div>
           </div>
 
-          <div class="collapse" id="bib-text-werrange">
+          <div class="collapse" id="bib-text-uh-mazing">
             <div class="card card-body z-depth-0">
               <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-                @inproceedings{range-wer,<br>
-                  title     = {Beyond Single Ground Truth: Reference Monism as Epistemic Injustice in ASR Evaluation},<br>
-                  author    = {Anna Seo Gyeong Choi and Maria Teleki and James Caverlee and Miguel del Rio and Corey Miller and Hoon Choi},<br>
-                  year      = {2026},<br>
-                  booktitle = {Preprint}<br>
+                @article{zufle26_uh-mazing,<br>
+                  title  = {The Role of Disfluencies in Speech Translation},<br>
+                  author = {Maike Züfle and Maria Teleki and Fabian Retkowski and Vilém Zouhar and Oliver Grabner and Alexander Waibel and James Caverlee and Jan Niehues},<br>
+                  year   = {2026},<br>
+                  journal = {arXiv:2608.02138}<br>
                 }
               </code>
             </div>
           </div>
-        </td>
-      </tr>
-<tr id="pub-9" data-stage="speechllm llm">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" style="max-width: 80px;" src="./img/dres-img.png">
-        </td>
-      <td class="button-cell" style="font-size: large;"><span class="preprint-tag">PREPRINT</span>Conversational Speech Reveals Structural Robustness Failures in SpeechLLM Backbones<br>
-        <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Sai Janjur, Haoran Liu, Oliver Grabner, Ketan Verma, Thomas Docog, Xiangjue Dong, Lingfeng Shi, Cong Wang, Stephanie Birkelbach, Jason Kim, Yin Zhang, Éva Székely, James Caverlee</b><br>
-        <i class="collab-line" style="font-size: medium;">Collaboration w/ KTH Royal Institute of Technology</i><br>
-        <div style="height:5px;"></div>
-        <div class="button-cell">
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/dres.pdf" role="button">Paper</a>
-          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-dres" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-dres" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_when-speechllms-process-transcripts-activity-7437655306962321408--Xzk?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button">LinkedIn Explainer</a>
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/mariateleki/dres" role="button">Code</a>
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/Oliver-DRES-Poster.pdf" role="button">Poster</a>
-        </div>
+  </article>
+  <h2 class="pub-year" data-year="2026">2026</h2>
+  <article class="pub-item" id="oth-1" data-year="2026" data-type="conference" data-role="ug" data-topics="education">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><span class="p-tag p-role p-role-ug">Mentee 1st author (UG)</span><span class="p-tag p-fmt">Poster</span><button class="p-tag p-topic" data-topic="education">Education</button></div>
+    <p class="pub-title">PromptHelper: A Prompt Recommender System for Encouraging Creativity in AI Chatbot Interactions</p>
+    <b style="font-size: medium;">Jason Kim, <b><u>Maria Teleki</u></b>, James Caverlee</b><br>
+          <a href="https://chi2026.acm.org/">CHI EA 2026</a><br>
 
-        <div class="collapse" id="abstract-text-dres">
-          <div class="card card-body z-depth-0" style="font-size: small;">
-            LLMs serve as the backbone in SpeechLLMs, yet their behavior on spontaneous conversational input remains poorly understood. Conversational speech contains pervasive disfluencies -- interjections, edits, and parentheticals -- that are rare in the written corpora used for pre-training. Because gold disfluency removal is a deletion-only task, it serves as a controlled probe to determine whether a model performs faithful structural repair or biased reinterpretation. Using the DRES evaluation framework, we evaluate proprietary and open-source LLMs across architectures and scales. We show that model performance clusters into stable precision-recall regimes reflecting distinct “editing policies.” Notably, reasoning models systematically over-delete fluent content, revealing a bias toward semantic abstraction over structural fidelity. While fine-tuning achieves SOTA results, it harms generalization. Our findings demonstrate that robustness to speech is shaped by specific training objectives.
+          <div class="button-cell">
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://arxiv.org/pdf/2601.15575" role="button">Paper</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/Jason-PromptHelper-Poster.pdf" role="button">Poster</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/ic2s2_26_PromptHelper.pdf" role="button">IC2S2 Abstract</a>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-ID-013k" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-ID-013k" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://anonymous.4open.science/r/Prompt_Recommender-6B80/README.md" role="button">GitHub</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_openai-chatgpt-gemini-activity-7420500488133206016-jOpq?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button">LinkedIn Explainer</a>
           </div>
-        </div>
 
-        <div class="collapse" id="bib-text-dres">
-          <div class="card card-body z-depth-0">
-            <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-              @inproceedings{teleki26_dres,<br>
-                title     = {Conversational Speech Reveals Structural Robustness Failures in SpeechLLM Backbones},<br>
-                author    = {Maria Teleki and Sai Janjur and Haoran Liu and Oliver Grabner and Ketan Verma and Thomas Docog and Xiangjue Dong and Lingfeng Shi and Cong Wang and Stephanie Birkelbach and Jason Kim and Yin Zhang and James Caverlee},<br>
-                year      = {2025},<br>
-              }
-            </code>
+          <div class="collapse" id="abstract-text-ID-013k">
+            <div class="card card-body z-depth-0" style="font-size: small;">
+              Prompting is central to interaction with AI systems, yet many users struggle to explore alternative directions, articulate creative intent, or understand how variations in prompts shape model outputs. We introduce prompt recommender systems (PRS) as an interaction approach that supports exploration, suggesting contextually relevant follow-up prompts. We present PromptHelper, a PRS prototype integrated into an AI chatbot that surfaces semantically diverse prompt suggestions while users work on real writing tasks. We evaluate PromptHelper in a 2x2 fully within-subjects study (N=32) across creative and academic writing tasks. Results show that PromptHelper significantly increases users' perceived exploration and expressiveness without increasing cognitive workload. Qualitative findings illustrate how prompt recommendations help users branch into new directions, overcome uncertainty about what to ask next, and better articulate their intent. We discuss implications for designing AI interfaces that scaffold exploratory interaction while preserving user agency, and release open-source resources to support research on prompt recommendation.
           </div>
-        </div>
-      </td>
-      </tr>
-<tr id="pub-10" data-stage="speechllm">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/voice-words.png">
-        </td>
+          </div>
 
-        <td style="font-size: large;">The Voice Behind the Words: Quantifying Intersectional Bias in SpeechLLMs<br>
-          <b style="font-size: medium;">Shree Harsha Bokkahalli Satish, Christoph Minixhofer, <b><u>Maria Teleki</u></b>, James Caverlee, Ondřej Klejch, Peter Bell, Gustav Eje Henter, Éva Székely</b><br>
+          <div class="collapse" id="bib-text-ID-013k">
+            <div class="card card-body z-depth-0">
+              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+                @inproceedings{kim26_prompthelper,<br>
+                  title     = {{PromptHelper: A Prompt Recommender System for Encouraging Creativity in AI Chatbot Interactions}},<br>
+                  author    = {Jason Kim and Maria Teleki and James Caverlee},<br>
+                  year      = {2026},<br>
+                  booktitle = {arXiv}<br>
+                }
+              </code>
+            </div>
+          </div>
+  </article>
+  <article class="pub-item" id="oth-10" data-year="2026" data-type="journal survey" data-role="cofirst" data-topics="storytelling">
+    <div class="pub-tags"><span class="p-tag p-type p-type-journal">Journal</span><span class="p-tag p-type p-type-survey">Survey</span><span class="p-tag p-fmt">Extended version</span><button class="p-tag p-topic" data-topic="storytelling">Generative Storytelling</button></div>
+    <p class="pub-title">A Survey on LLMs for Story Generation</p>
+    <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Xiangjue Dong, Peter Carragher, Vedangi Bengali, Tian Liu, Haoran Liu, Sai Tejas Janjur, Thomas Docog, Stephanie Birkelbach, Oliver Grabner, Cong Wang, Ting Liu, Yin Zhang, Frank Shipman, James Caverlee</b><br>
+          <i class="collab-line" style="font-size: medium;">Collaboration w/ Carnegie Mellon University</i><br>
+          <a href="https://2025.emnlp.org">EMNLP Findings 2025</a> + TIST 2026 (Extended Version)<br>
+
+          <div class="button-cell">
+            <a class="btn btn-sm z-depth-0" style="text-decoration: none; background-color: #fde8e8; color: #922b21; border: 1px solid #e8a8a8;" href="pdf/EXTENDED_A_Survey_on_LLMs_for_Story_Generation.pdf" role="button">Extended Paper</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="pdf/A_Survey_on_LLMs_for_Story_Generation.pdf" role="button">Paper</a>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-8" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-8" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/mariateleki/Awesome-Story-Generation" role="button">GitHub</a>
+          </div>
+
+          <div class="collapse" id="abstract-text-8">
+            <div class="card card-body z-depth-0" style="font-size: small;">
+              Methods for story generation with Large Language Models (LLMs) have come into the spotlight recently. We create a novel taxonomy of LLMs for story generation consisting of two major paradigms: (i) independent story generation by an LLM, and (ii) author-assistance for story generation -- a collaborative approach with LLMs supporting human authors. We compare existing works based on their methodology, datasets, generated story types, evaluation methods, and LLM usage. With a comprehensive survey, we identify potential directions for future work. 
+          </div>
+          </div>
+        
+          <div class="collapse" id="bib-text-8">
+            <div class="card card-body z-depth-0">
+              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+                @inproceedings{teleki25_survey,<br>
+                  title     = {{A Survey on LLMs for Story Generation}},<br>
+                  author    = {Maria Teleki and Vedangi Bengali and Xiangjue Dong and Sai Tejas Janjur and Haoran Liu and Tian Liu and Cong Wang and Ting Liu and Yin Zhang and Frank Shipman and James Caverlee},<br>
+                  year      = {2025},<br>
+                  booktitle = {EMNLP Findings}<br>
+                }
+              </code>
+            </div>
+          </div>
+  </article>
+  <article class="pub-item" id="oth-2" data-year="2026" data-type="conference" data-role="first" data-topics="governance">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><button class="p-tag p-topic" data-topic="governance">AI Governance</button></div>
+    <p class="pub-title">The Due Process Deficit: Auditing AI Governance in U.S. Higher Education</p>
+    <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Anna Seo Gyeong Choi<sup>*</sup>, Anne Duray<sup>*</sup>, Haoran Liu, Junyan Zhang, Xiangjue Dong, Dilma Da Silva, Allison Koenecke<sup>†</sup>, James Caverlee<sup>†</sup></b><br>
+          <i class="collab-line" style="font-size: medium;">Collaboration w/ Cornell University, AAAS Science and Technology Policy Fellow</i><br>
+          <a href="https://facctconference.org/2026/">FAccT 2026</a> <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2 (Oral)</a></i><br>
+
+          <div class="button-cell">
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/FAccT_26_ACAI.pdf" role="button">Paper</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://acai-us79.org/" role="button" target="_blank">ACAI-US79.ORG</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/FAccT26-TheDueProcessDeficit.pdf" role="button" target="_blank">Slides</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/ic2s2_26_ACAI.pdf" role="button">IC2S2 Abstract</a>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-acai" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-acai" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+          </div>
+
+          <div class="collapse" id="abstract-text-acai">
+            <div class="card card-body z-depth-0" style="font-size: small;">
+              U.S. universities have met artificial intelligence with policy -- revised honor codes, AI use guidelines, and detection tools to enforce them -- but the procedural infrastructure that would let affected parties understand, contest, and seek redress for AI-related decisions has not kept pace. We present ACAI-US79, an institutional audit of AI governance across 79 U.S. universities spanning R1, R2, and teaching-focused institutions, and ACAI, the Academic AI Capacity Index: an interpretable measure of the public legibility of governance structures that allocate authority and accountability. Unlike prior audits focused on pedagogical guidance at elite or R1-only samples, ACAI shifts the analytic frame to procedural accountability, evaluating four domains — policy clarity, faculty support, feedback mechanisms, and AI detection tool governance — through time-bounded review of institutionally authoritative materials. We find that governance capacity is systematically concentrated in rule articulation while mechanisms for participation, feedback, and procedural constraint are underdeveloped, and that AI research intensity is largely uncorrelated with AI governance capacity -- i.e., we find that technical leadership does not translate into procedural accountability. We further show that LLM-based audits produce unstable institutional rankings, demonstrating the continued necessity of human judgment in high-stakes audit contexts. We release the dataset, audit instrument, and public website at acai-us79.org to support transparency, critique, and institutional self-reflection, laying empirical groundwork for accountable AI governance in higher education.
+            </div>
+          </div>
+
+          <div class="collapse" id="bib-text-acai">
+            <div class="card card-body z-depth-0">
+              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+                @inproceedings{teleki26_acai,<br>
+                  title     = {The Due Process Deficit: Auditing AI Governance in U.S. Higher Education},<br>
+                  author    = {Maria Teleki and Anna Seo Gyeong Choi and Anne Duray and Haoran Liu and Junyan Zhang and Xiangjue Dong and Dilma Da Silva and James Caverlee and Allison Koenecke},<br>
+                  year      = {2026},<br>
+                  booktitle = {ACM FAccT 2026}<br>
+                }
+              </code>
+            </div>
+          </div>
+  </article>
+  <article class="pub-item" id="oth-3" data-year="2026" data-type="preprint" data-role="ms" data-topics="education governance">
+    <div class="pub-tags"><span class="p-tag p-role p-role-ms">Mentee 1st author (MS)</span><button class="p-tag p-topic" data-topic="education">Education</button><button class="p-tag p-topic" data-topic="governance">AI Governance</button></div>
+    <p class="pub-title"><span class="pub-title-sm">When Behavioral Traces Mislead: Evaluating Evidence Adequacy in Learning Analytics</span></p>
+    <b style="font-size: medium;">Junhyeon Kwon, Jobin Varughese, <b><u>Maria Teleki</u></b>, Mohsen Dorodchi</b><br>
+          <i class="collab-line" style="font-size: medium;">Collaboration w/ UNC Charlotte</i><br>
+          <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2 (Oral)</a></i><br>
+          <div style="height:5px;"></div>
+          <div class="button-cell">
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-behavioral-traces" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/ic2s2_26_BehavioralTraces.pdf" role="button">IC2S2 Abstract</a>
+          </div>
+
+          <div class="collapse" id="abstract-text-behavioral-traces">
+            <div class="card card-body z-depth-0" style="font-size: small;">
+              The transition from high school to college requires students to shift from externally guided behaviors to independent self-regulated learning. In large-enrollment computing courses, learning management system data provides scalable traces of how students distribute coursework across a semester. Such temporal behaviors are widely used in learning analytics systems to infer risk and trigger interventions, yet the evidentiary adequacy of these signals remains unclear.
+              We examine whether submission timing patterns meaningfully distinguish learners and whether they support individual-level decisions. We analyze 32,275 assignment submissions from 3,982 students across four introductory computing courses over six semesters. To compare heterogeneous assignments, we introduce the Submission Fraction Index (SFI), a normalized representation of when work is submitted within an available time window.
+              Using semester-long SFI trajectories, we identify recurring pacing profiles---consistent-early, gradual-early, gradual-late, and consistent-late---and evaluate their relationship to academic outcomes. Earlier and more organized pacing corresponds to moderately higher grades at the group level; however, outcome distributions substantially overlap across profiles. Predictive models trained on submission timing explain little individual performance variance (R² ≈ 0.05) indicating limited diagnostic power.
+              These findings show that temporal behavior differentiates strategies but weakly identifies individual learning needs. When multiple pacing patterns lead to similar outcomes, behavioral traces alone cannot justify fine-grained intervention decisions.
+              Our results suggest that learning analytics systems should align intervention granularity with measurement reliability, using temporal pacing information to scaffold planning and awareness. This work reframes common analytics practices by emphasizing evidentiary limits in large-scale educational decision-making and highlights the need for context-aware approaches when designing responsible support systems.
+            </div>
+          </div>
+  </article>
+  <article class="pub-item" id="oth-7" data-year="2026" data-type="preprint" data-role="ug" data-topics="bias">
+    <div class="pub-tags"><span class="p-tag p-role p-role-ug">Mentee 1st author (UG)</span><span class="p-tag p-fmt">Short</span><button class="p-tag p-topic" data-topic="bias">Bias/Fairness, Personas, &amp; Social Reasoning</button></div>
+    <p class="pub-title"><span class="pub-title-sm">Detecting and Mitigating Demographic Bias in LLM-Based Resume Evaluation</span></p>
+    <b style="font-size: medium;">Oluwadayo Bamgbelu, <b><u>Maria Teleki</u></b>*, Xiangjue Dong*, James Caverlee</b><br>
+          <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2</a></i><br>
+          <div style="height:5px;"></div>
+          <div class="button-cell">
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-resumebias" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+          </div>
+
+          <div class="collapse" id="bib-text-resumebias">
+            <div class="card card-body z-depth-0">
+              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+                @misc{bamgbelu_resume_bias_llm,<br>
+                  title  = {Detecting and Mitigating Demographic Bias in LLM-Based Resume Evaluation},<br>
+                  author = {Oluwadayo Bamgbelu and Maria Teleki and Xiangjue Dong and James Caverlee},<br>
+                  note   = {Short paper / work in progress}<br>
+                }
+              </code>
+            </div>
+          </div>
+  </article>
+  <article class="pub-item" id="oth-9" data-year="2026" data-type="conference" data-role="" data-topics="education">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><span class="p-tag p-fmt">Demo</span><button class="p-tag p-topic" data-topic="education">Education</button></div>
+    <p class="pub-title"><span class="pub-title-sm">AI in the Loop: A Multimodal Assistant for Real-Time Lecture Comprehension</span></p>
+    <b style="font-size: medium;">Amanda Lacy, <b><u>Maria Teleki</u></b>, Esau Hutcherson, Jobin Varughese, Jun Kwon, Frank Shipman, Tracy Hammond</b><br>
+              <i class="collab-line" style="font-size: medium;">Collaboration w/ Texas A&amp;M University Center for Teaching Excellence &amp; Office of the Provost</i><br>
+              <a href="https://learningatscale.acm.org/las2026/">L@S 2026</a><br>
+              <div class="button-cell">
+                <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/L_S_Demo_AIinTheLoop.pdf" role="button">Paper</a>
+                <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-aiintheloop" aria-expanded="false" aria-controls="abstract-aiintheloop">Abstract</button>
+                <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-aiintheloop" aria-expanded="false" aria-controls="bib-aiintheloop">Bib</button>
+                <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_ai-in-the-loop-a-multimodal-assistant-for-activity-7460236175551791105-4aGS?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button">LinkedIn Explainer</a>
+              </div>
+              <div class="collapse" id="abstract-aiintheloop">
+                <div class="card card-body z-depth-0" style="font-size: small;">
+                  Synchronous learning environments often present a bandwidth problem where high-density visual and auditory information is lost due to fast-paced delivery or inaccessible presentation methods. We present AI in the Loop, a multimodal assistant that supports real-time lecture comprehension by integrating live speech recognition, slide content extraction, and an LLM-powered question answering interface. The system allows students to query lecture content in natural language during class, receiving contextually grounded responses drawn from both spoken audio and displayed slides. Our demo showcases the system in a live classroom setting, highlighting its potential to reduce cognitive load and support diverse learners.
+                </div>
+              </div>
+              <div class="collapse" id="bib-aiintheloop">
+                <div class="card card-body z-depth-0">
+                  <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+                    @inproceedings{lacy-etal-2026-aiintheloop,<br>
+                      title = "{AI} in the Loop: A Multimodal Assistant for Real-Time Lecture Comprehension",<br>
+                      author = "Lacy, Amanda and<br>
+                        Teleki, Maria and<br>
+                        Hutcherson, Esau and<br>
+                        Varughese, Jobin and<br>
+                        Kwon, Jun and<br>
+                        Shipman, Frank and<br>
+                        Hammond, Tracy",<br>
+                      booktitle = "Proceedings of the Thirteenth ACM Conference on Learning at Scale",<br>
+                      year = "2026",<br>
+                    }
+                  </code>
+                </div>
+              </div>
+  </article>
+  <article class="pub-item" id="pub-1" data-year="2026" data-type="preprint position" data-role="cofirst" data-topics="asr">
+    <div class="pub-tags"><span class="p-tag p-type p-type-position">Position Paper</span><button class="p-tag p-topic" data-topic="asr">ASR&rarr;LLM&rarr;STT &amp; SpeechLLMs</button></div>
+    <p class="pub-title">A Cross-Community Agenda for Speech AI</p>
+    <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Kimi V. Wenzel, Anna Seo Gyeong Choi, Tobias Weinberg, Shree Harsha Bokkahalli Satish, Stephanny Sanchez, Belu Ticona, Ariadna Sanchez, Yash Sonkar, Aarti Mathur, Christoph Minixhofer, Abraham Glasser, Raja Kushalnagar, James Caverlee, Minha Lee, Shaomei Wu, Alyssa Hillary Zisk, Éva Székely, Dylan Gaines, Angelika Seeschaaf Veres, Seray Ibrahim, Nicholas Cummins, Allison Koenecke</b><br>
+          <i class="collab-line" style="font-size: medium; line-height: 1.35; display: block;">Collaboration w/ Carnegie Mellon University, Cornell University, Cornell Tech, KTH Royal Institute of Technology, University of Alberta, George Mason University, University of Edinburgh, IIIT Hyderabad, Chegg Inc., Deepgram, Gallaudet University, Eindhoven University of Technology, AImpower.org, AssistiveWare, Kennesaw State University, OCAD University, King's College London</i>
+          <div class="button-cell">
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/CrossCommunityAgenda.pdf" role="button">Paper</a>
+          </div>
+  </article>
+  <article class="pub-item" id="pub-10" data-year="2026" data-type="conference" data-role="" data-topics="asr bias">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><button class="p-tag p-topic" data-topic="asr">ASR&rarr;LLM&rarr;STT &amp; SpeechLLMs</button><button class="p-tag p-topic" data-topic="bias">Bias/Fairness, Personas, &amp; Social Reasoning</button></div>
+    <p class="pub-title">The Voice Behind the Words: Quantifying Intersectional Bias in SpeechLLMs</p>
+    <b style="font-size: medium;">Shree Harsha Bokkahalli Satish, Christoph Minixhofer, <b><u>Maria Teleki</u></b>, James Caverlee, Ondřej Klejch, Peter Bell, Gustav Eje Henter, Éva Székely</b><br>
           <i class="collab-line" style="font-size: medium;">Collaboration w/ KTH Royal Institute of Technology, University of Edinburgh</i><br>
           <a href="https://interspeech2026.org/">INTERSPEECH 2026</a><br>
           <div class="button-cell">
@@ -457,87 +644,11 @@
               </code>
             </div>
           </div>
-        </td>
-      </tr>
-<tr id="pub-2" data-stage="asr llm downstream">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/uhmazing.png">
-        </td>
-        <td class="button-cell" style="font-size: large;"><span class="co-first-author-tag">CO-1ST AUTHOR</span><span class="preprint-tag">PREPRINT</span>The Role of Disfluencies in Speech Translation<br>
-          <b style="font-size: medium;"><b><u>Maria Teleki</u></b>*, Maike Züfle*, Fabian Retkowski, Vilém Zouhar, Oliver Grabner, Alexander Waibel, James Caverlee, Jan Niehues</b><br>
-          <i class="collab-line" style="font-size: medium;">Collaboration w/ Karlsruhe Institute of Technology, ETH Zürich</i><br>
-          <div style="height:5px;"></div>
-          <div class="button-cell">
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://arxiv.org/pdf/2608.02138" role="button">Paper</a>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-uh-mazing" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-uh-mazing" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-          </div>
-
-          <div class="collapse" id="abstract-text-uh-mazing">
-            <div class="card card-body z-depth-0" style="font-size: small;">
-              Current speech translation systems, including SpeechLLMs, are trained on cleaned text and tend to strip disfluencies like filled pauses and false starts rather than translate them. We show this comes at a cost: disfluencies carry meaning that gets lost when speech is cleaned up. To study this systematically, we introduce Uh-Mazing, a benchmark of human-translated, disfluency-annotated Switchboard speech covering English into eight target languages. Across these languages and several architectures, we find that false starts and self-repairs, not filled pauses or discourse markers, drive most of the translation-quality loss, and that models which fail to preserve a disfluency tend to omit it rather than mistranslate it. We show inference-time decoding can mitigate this without retraining, and release the benchmark and code.
-            </div>
-          </div>
-
-          <div class="collapse" id="bib-text-uh-mazing">
-            <div class="card card-body z-depth-0">
-              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-                @article{zufle26_uh-mazing,<br>
-                  title  = {The Role of Disfluencies in Speech Translation},<br>
-                  author = {Maike Züfle and Maria Teleki and Fabian Retkowski and Vilém Zouhar and Oliver Grabner and Alexander Waibel and James Caverlee and Jan Niehues},<br>
-                  year   = {2026},<br>
-                  journal = {arXiv:2608.02138}<br>
-                }
-              </code>
-            </div>
-          </div>
-        </td>
-      </tr>
-<tr id="pub-3" data-stage="asr llm">
-      <td style="width: 35%; vertical-align: top;">
-        <img class="preview rounded z-depth-0" style="max-width: 130px;" src="./img/zscores.png">
-      </td>
-
-      <td class="button-cell" style="font-size: large;">Z-Scores: A Metric for Linguistically Assessing Disfluency Removal<br>
-        <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Sai Janjur, Haoran Liu, Oliver Grabner, Ketan Verma, Thomas Docog, Xiangjue Dong, Lingfeng Shi, Cong Wang, Stephanie Birkelbach, Jason Kim, Yin Zhang, James Caverlee</b><br>
-        <a href="https://2026.ieeeicassp.org/">ICASSP 2026</a><br>
-
-        <div class="button-cell">
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://arxiv.org/pdf/2509.20319" role="button">Paper</a>
-          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-zscores" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-zscores" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/mariateleki/zscore" role="button">Code</a>
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/Zscores-ICASSP26.pdf" role="button">Poster</a>
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_dres-benchmarking-llms-for-disfluency-removal-activity-7419463927719350272-M07R?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button">LinkedIn Explainer</a>
-        </div>
-
-        <div class="collapse" id="abstract-text-zscores">
-          <div class="card card-body z-depth-0" style="font-size: small;">
-            Evaluating disfluency removal in speech requires more than aggregate token-level scores. Traditional word-based metrics such as precision, recall, and F1 (E-Scores) capture overall performance but cannot reveal why models succeed or fail. We introduce Z-Scores, a span-level linguistically-grounded evaluation metric that categorizes system behavior across distinct disfluency types (EDITED, INTJ, PRN). Our deterministic alignment module enables robust mapping between generated text and disfluent transcripts, allowing Z-Scores to expose systematic weaknesses that word-level metrics obscure. By providing category-specific diagnostics, Z-Scores enable researchers to identify model failure modes and design targeted interventions -- such as tailored prompts or data augmentation -- yielding measurable performance improvements. A case study with LLMs shows that Z-scores uncover challenges with INTJ and PRN disfluencies hidden in aggregate F1, directly informing model refinement strategies. 
-          </div>
-        </div>
-
-        <div class="collapse" id="bib-text-zscores">
-          <div class="card card-body z-depth-0">
-            <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-              @inproceedings{teleki25_zscores,<br>
-                title     = {Z-Scores: A Metric for Linguistically Assessing Disfluency Removal},<br>
-                author    = {Maria Teleki and Sai Janjur and Haoran Liu and Oliver Grabner and Ketan Verma and Thomas Docog and Xiangjue Dong and Lingfeng Shi and Cong Wang and Stephanie Birkelbach and Jason Kim and Yin Zhang and James Caverlee},<br>
-                year      = {2025},<br>
-                booktitle = {ICASSP},<br>
-              }
-            </code>
-          </div>
-        </div>
-      </td>
-      </tr>
-<tr id="pub-13" data-stage="tts downstream">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="55%" src="./img/vicarious-iui2.png">
-        </td>
-        
-        <td style="font-size: large;"><span class="short-tag">POSTER</span>"Walk a Mile in My Voice": Voice Conversion Shapes Trust, Attribution, and Empathy in Human–AI Speech Interactions<br>
-          <b style="font-size: medium;">Shree Harsha Bokkahalli Satish, <b><u>Maria Teleki</u></b>, Christoph Minixhofer, Ondrej Klejch, Peter Bell, Éva Székely</b><br>
+  </article>
+  <article class="pub-item" id="pub-13" data-year="2026" data-type="conference" data-role="" data-topics="bias">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><span class="p-tag p-fmt">Poster</span><button class="p-tag p-topic" data-topic="bias">Bias/Fairness, Personas, &amp; Social Reasoning</button></div>
+    <p class="pub-title">"Walk a Mile in My Voice": Voice Conversion Shapes Trust, Attribution, and Empathy in Human–AI Speech Interactions</p>
+    <b style="font-size: medium;">Shree Harsha Bokkahalli Satish, <b><u>Maria Teleki</u></b>, Christoph Minixhofer, Ondrej Klejch, Peter Bell, Éva Székely</b><br>
           <i class="collab-line" style="font-size: medium;">Collaboration w/ KTH Royal Institute of Technology, University of Edinburgh</i><br>
           <a href="https://iui.acm.org/2026/">IUI 2026</a> <i class="presented-at">Presented at <a href="https://chi2026.acm.org/">CHI</a></i><br>
 
@@ -570,16 +681,11 @@
               </code>
             </div>
           </div>
-        </td>
-        </tr>
-<tr id="pub-17" data-stage="downstream">
-
-         <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/podchecker.png">
-        </td>
-        
-        <td style="font-size: large;"><span class="demo-tag">DEMO</span><span class="ug-first-author-tag">UG 1ST AUTHOR</span>PodChecker: An Interpretable Fact-Checking Companion for Podcasts<br>
-          <b style="font-size: medium;">Anna Irmetova, Haoran Liu, <b><u>Maria Teleki</u></b>, Peter Carragher, Julie Zhang, James Caverlee</b><br>
+  </article>
+  <article class="pub-item" id="pub-17" data-year="2026" data-type="workshop" data-role="ug" data-topics="media">
+    <div class="pub-tags"><span class="p-tag p-type p-type-workshop">Workshop</span><span class="p-tag p-role p-role-ug">Mentee 1st author (UG)</span><span class="p-tag p-fmt">Demo</span><button class="p-tag p-topic" data-topic="media">Social Media</button></div>
+    <p class="pub-title">PodChecker: An Interpretable Fact-Checking Companion for Podcasts</p>
+    <b style="font-size: medium;">Anna Irmetova, Haoran Liu, <b><u>Maria Teleki</u></b>, Peter Carragher, Julie Zhang, James Caverlee</b><br>
           <i class="collab-line" style="font-size: medium;">Collaboration w/ Carnegie Mellon University</i><br>
           <a href="https://sites.google.com/view/misd-2026/">MisD@ICWSM 2026</a><br>
 
@@ -608,14 +714,11 @@
               </code>
             </div>
           </div>
-        </td>
-        </tr>
-<tr id="pub-18" data-stage="downstream">
-            <td style="width: 35%; vertical-align: top;">
-              <img class="preview rounded z-depth-0" width="90%" src="./img/choir-diagram.png">
-            </td>
-            <td style="font-size: large;"><span class="pub-title-sm">CHOIR: Harmonizing Structured Persona Diversity for Robust Collaborative LLM Reasoning</span><br>
-              <b style="font-size: medium;">Xiangjue Dong, Cong Wang, <b><u>Maria Teleki</u></b>, Millennium Bismay, Ruihong Huang, and James Caverlee</b><br>
+  </article>
+  <article class="pub-item" id="pub-18" data-year="2026" data-type="conference" data-role="" data-topics="bias">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><button class="p-tag p-topic" data-topic="bias">Bias/Fairness, Personas, &amp; Social Reasoning</button></div>
+    <p class="pub-title"><span class="pub-title-sm">CHOIR: Harmonizing Structured Persona Diversity for Robust Collaborative LLM Reasoning</span></p>
+    <b style="font-size: medium;">Xiangjue Dong, Cong Wang, <b><u>Maria Teleki</u></b>, Millennium Bismay, Ruihong Huang, and James Caverlee</b><br>
               <a href="https://aclanthology.org/2026.acl-long.2175/">ACL 2026</a><br>
 
               <div class="button-cell">
@@ -649,16 +752,11 @@
                   </code>
                 </div>
               </div>
-            </td>
-          </tr>
-<tr id="pub-19" data-stage="downstream">
-
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/socialpulse.png">
-        </td>
-
-        <td style="font-size: large;"><span class="short-tag">SHORT</span><span class="ug-first-author-tag">UG 1ST AUTHOR</span><span class="pub-title-sm">SocialPulse: An Open-Source Subreddit Sensemaking Toolkit</span><br>
-          <b style="font-size: medium;">Stephanie Birkelbach, <b><u>Maria Teleki</u></b>, Peter Carragher, Xiangjue Dong, Nehul Bhatnagar, James Caverlee</b><br>
+  </article>
+  <article class="pub-item" id="pub-19" data-year="2026" data-type="workshop" data-role="ug" data-topics="media">
+    <div class="pub-tags"><span class="p-tag p-type p-type-workshop">Workshop</span><span class="p-tag p-role p-role-ug">Mentee 1st author (UG)</span><span class="p-tag p-fmt">Short</span><button class="p-tag p-topic" data-topic="media">Social Media</button></div>
+    <p class="pub-title"><span class="pub-title-sm">SocialPulse: An Open-Source Subreddit Sensemaking Toolkit</span></p>
+    <b style="font-size: medium;">Stephanie Birkelbach, <b><u>Maria Teleki</u></b>, Peter Carragher, Xiangjue Dong, Nehul Bhatnagar, James Caverlee</b><br>
           <i class="collab-line" style="font-size: medium;">Collaboration w/ Carnegie Mellon University, Revionics</i><br>
           <a href="https://social-llm-workshop.github.io/">SocialLLM@ICWSM 26</a> <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2 (Oral)</a></i><br>
 
@@ -691,18 +789,179 @@
               </code>
             </div>
           </div>
-        </td>
-        </tr>
-  </table>
-  <p class="pub-group-head">2025</p>
-  <table class="table table-borderless table-sm">
-<tr id="pub-5" data-stage="asr llm">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="85%" src="./img/icwsm25_diagram.png">
-        </td>
+  </article>
+  <article class="pub-item" id="pub-3" data-year="2026" data-type="conference" data-role="first" data-topics="disfluency">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><button class="p-tag p-topic" data-topic="disfluency">Disfluency &amp; Paralinguistics</button></div>
+    <p class="pub-title">Z-Scores: A Metric for Linguistically Assessing Disfluency Removal</p>
+    <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Sai Janjur, Haoran Liu, Oliver Grabner, Ketan Verma, Thomas Docog, Xiangjue Dong, Lingfeng Shi, Cong Wang, Stephanie Birkelbach, Jason Kim, Yin Zhang, James Caverlee</b><br>
+        <a href="https://2026.ieeeicassp.org/">ICASSP 2026</a><br>
+
+        <div class="button-cell">
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://arxiv.org/pdf/2509.20319" role="button">Paper</a>
+          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-zscores" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-zscores" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/mariateleki/zscore" role="button">Code</a>
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/Zscores-ICASSP26.pdf" role="button">Poster</a>
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_dres-benchmarking-llms-for-disfluency-removal-activity-7419463927719350272-M07R?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button">LinkedIn Explainer</a>
+        </div>
+
+        <div class="collapse" id="abstract-text-zscores">
+          <div class="card card-body z-depth-0" style="font-size: small;">
+            Evaluating disfluency removal in speech requires more than aggregate token-level scores. Traditional word-based metrics such as precision, recall, and F1 (E-Scores) capture overall performance but cannot reveal why models succeed or fail. We introduce Z-Scores, a span-level linguistically-grounded evaluation metric that categorizes system behavior across distinct disfluency types (EDITED, INTJ, PRN). Our deterministic alignment module enables robust mapping between generated text and disfluent transcripts, allowing Z-Scores to expose systematic weaknesses that word-level metrics obscure. By providing category-specific diagnostics, Z-Scores enable researchers to identify model failure modes and design targeted interventions -- such as tailored prompts or data augmentation -- yielding measurable performance improvements. A case study with LLMs shows that Z-scores uncover challenges with INTJ and PRN disfluencies hidden in aggregate F1, directly informing model refinement strategies. 
+          </div>
+        </div>
+
+        <div class="collapse" id="bib-text-zscores">
+          <div class="card card-body z-depth-0">
+            <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+              @inproceedings{teleki25_zscores,<br>
+                title     = {Z-Scores: A Metric for Linguistically Assessing Disfluency Removal},<br>
+                author    = {Maria Teleki and Sai Janjur and Haoran Liu and Oliver Grabner and Ketan Verma and Thomas Docog and Xiangjue Dong and Lingfeng Shi and Cong Wang and Stephanie Birkelbach and Jason Kim and Yin Zhang and James Caverlee},<br>
+                year      = {2025},<br>
+                booktitle = {ICASSP},<br>
+              }
+            </code>
+          </div>
+        </div>
+  </article>
+  <article class="pub-item" id="pub-6" data-year="2026" data-type="preprint" data-role="cofirst" data-topics="asr">
+    <div class="pub-tags"><button class="p-tag p-topic" data-topic="asr">ASR&rarr;LLM&rarr;STT &amp; SpeechLLMs</button></div>
+    <p class="pub-title">SpeechSpectrum: A Linguistic Fidelity Spectrum for Accountable Speech-to-Text</p>
+    <b style="font-size: medium;"><b><u>Maria Teleki</u></b>*, Anna Seo Gyeong Choi*, Miguel del Rio, Corey Miller<sup>†</sup>, James Caverlee<sup>†</sup>,<br>Allison Koenecke<sup>†</sup></b><br>
+        <i class="collab-line" style="font-size: medium;">Collaboration w/ Cornell University, RevAI</i><br>
+        <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2</a>, <a href="https://speechai4all.org/">SpeechAI4All@CHI '26</a></i><br>
+        <div style="height:5px;"></div>
+        <div class="button-cell">
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/2026SpeechSpectrum.pdf" role="button">Paper</a>
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/2026IC2S2_SpeechSpectrum.pdf" role="button">IC2S2 Abstract</a>
+          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-speechspectrum" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-speechspectrum" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/CHI-SpeechSpectrum-Poster.pdf" role="button">Poster</a>
+        </div>
+
+        <div class="collapse" id="abstract-text-speechspectrum">
+          <div class="card card-body z-depth-0" style="font-size: small;">
+            Speech-to-text (STT) systems are increasingly embedded in everyday technologies, yet they largely continue to treat transcription as a technical problem of accuracy, assuming a single "correct" representation of speech. This overlooks that speech can be transcribed in multiple legitimate ways, and that different contexts demand different balances of fidelity, conciseness, and emphasis. We contribute SpeechSpectrum, a framework reconceptualizing STT as cross-modal translation along a continuum of representational fidelity that makes these representational decisions explicit and user-controllable. Through theoretical analysis and empirical investigation, we show that existing STT systems already impose spectrum-based choices without user input, indicating the normative significance of who controls transcription outcomes. Our user study (N=52) demonstrates that granting users explicit control over transcript representation improves task support, while a comparative study shows that large language models fail to capture the diversity and context-sensitivity of human preferences. We derive implications and recommendations for building STT systems that prioritize user agency in representational decisions, and release open-source code – including the speechspectrum Python package – and a prototype to support future research. Our work positions control over transcription fidelity as a core site of user agency in speech technologies, and shows that system-imposed defaults constitute an accountability gap.
+          </div>
+        </div>
+
+        <div class="collapse" id="bib-text-speechspectrum">
+          <div class="card card-body z-depth-0">
+            <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+              @inproceedings{choi26_speechspectrum,<br>
+                title     = {SpeechSpectrum: A Linguistic Fidelity Spectrum for Accountable<br>Speech-to-Text},<br>
+                author    = {Anna Seo Gyeong Choi and Maria Teleki and Miguel del Rio and James Caverlee and Corey Miller and Allison Koenecke},<br>
+                year      = {2026},<br>
+                booktitle = {Preprint}<br>
+              }
+            </code>
+          </div>
+        </div>
+  </article>
+  <article class="pub-item" id="pub-7" data-year="2026" data-type="preprint" data-role="" data-topics="asr bias">
+    <div class="pub-tags"><button class="p-tag p-topic" data-topic="asr">ASR&rarr;LLM&rarr;STT &amp; SpeechLLMs</button><button class="p-tag p-topic" data-topic="bias">Bias/Fairness, Personas, &amp; Social Reasoning</button></div>
+    <p class="pub-title">Beyond Single Ground Truth: Reference Monism as Epistemic Injustice in ASR Evaluation</p>
+    <b style="font-size: medium;">Anna Seo Gyeong Choi, <b><u>Maria Teleki</u></b>, James Caverlee, Miguel del Rio<sup>†</sup>, Corey Miller<sup>†</sup>, Hoon Choi<sup>†</sup></b><br>
+          <i class="collab-line" style="font-size: medium;">Collaboration w/ Cornell University, RevAI, Kangwon National University</i><br>
+          <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2</a></i><br>
+          <div style="height:5px;"></div>
+          <div class="button-cell">
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://arxiv.org/pdf/2605.07084" role="button">Paper</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/2026IC2S2_WERrange.pdf" role="button">IC2S2 Abstract</a>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-werrange" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-werrange" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+          </div>
+
+          <div class="collapse" id="abstract-text-werrange">
+            <div class="card card-body z-depth-0" style="font-size: small;">
+              Automatic speech recognition (ASR) evaluation compares system output to ground truth transcripts, with Word Error Rate (WER) quantifying the distance between them. But ground truth transcripts are not discovered – they are produced by human annotators following conventions that encode normative assumptions about which speech features matter. Different conventions (verbatim, non-verbatim, legal) produce different transcripts of identical speech and judge the same ASR output differently. This paper argues that reference monism – enforcing a single transcription convention as ground truth – commits epistemic injustice. Speakers with aphasia, whose speech includes clinically meaningful disfluencies, are systematically disadvantaged when evaluated against "clean" references that treat those disfluencies as errors. The harm is not merely differential performance, but that evaluative infrastructure lacks interpretive resources to recognize their contributions as legitimate. We develop a philosophical framework introducing the hermeneutical gap, formalize Epistemic Injustice Distance (EID) to measure reference monism's cost, and demonstrate empirically using AphasiaBank that WER varies depending on which convention defines ground truth. We propose WER-Range: reporting performance across legitimate conventions rather than assuming a single correct answer.
+            </div>
+          </div>
+
+          <div class="collapse" id="bib-text-werrange">
+            <div class="card card-body z-depth-0">
+              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+                @inproceedings{range-wer,<br>
+                  title     = {Beyond Single Ground Truth: Reference Monism as Epistemic Injustice in ASR Evaluation},<br>
+                  author    = {Anna Seo Gyeong Choi and Maria Teleki and James Caverlee and Miguel del Rio and Corey Miller and Hoon Choi},<br>
+                  year      = {2026},<br>
+                  booktitle = {Preprint}<br>
+                }
+              </code>
+            </div>
+          </div>
+  </article>
+  <article class="pub-item" id="pub-9" data-year="2026" data-type="preprint" data-role="first" data-topics="asr disfluency">
+    <div class="pub-tags"><button class="p-tag p-topic" data-topic="asr">ASR&rarr;LLM&rarr;STT &amp; SpeechLLMs</button><button class="p-tag p-topic" data-topic="disfluency">Disfluency &amp; Paralinguistics</button></div>
+    <p class="pub-title">Conversational Speech Reveals Structural Robustness Failures in SpeechLLM Backbones</p>
+    <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Sai Janjur, Haoran Liu, Oliver Grabner, Ketan Verma, Thomas Docog, Xiangjue Dong, Lingfeng Shi, Cong Wang, Stephanie Birkelbach, Jason Kim, Yin Zhang, Éva Székely, James Caverlee</b><br>
+        <i class="collab-line" style="font-size: medium;">Collaboration w/ KTH Royal Institute of Technology</i><br>
+        <div style="height:5px;"></div>
+        <div class="button-cell">
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/dres.pdf" role="button">Paper</a>
+          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-dres" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-dres" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_when-speechllms-process-transcripts-activity-7437655306962321408--Xzk?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button">LinkedIn Explainer</a>
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/mariateleki/dres" role="button">Code</a>
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/Oliver-DRES-Poster.pdf" role="button">Poster</a>
+        </div>
+
+        <div class="collapse" id="abstract-text-dres">
+          <div class="card card-body z-depth-0" style="font-size: small;">
+            LLMs serve as the backbone in SpeechLLMs, yet their behavior on spontaneous conversational input remains poorly understood. Conversational speech contains pervasive disfluencies -- interjections, edits, and parentheticals -- that are rare in the written corpora used for pre-training. Because gold disfluency removal is a deletion-only task, it serves as a controlled probe to determine whether a model performs faithful structural repair or biased reinterpretation. Using the DRES evaluation framework, we evaluate proprietary and open-source LLMs across architectures and scales. We show that model performance clusters into stable precision-recall regimes reflecting distinct “editing policies.” Notably, reasoning models systematically over-delete fluent content, revealing a bias toward semantic abstraction over structural fidelity. While fine-tuning achieves SOTA results, it harms generalization. Our findings demonstrate that robustness to speech is shaped by specific training objectives.
+          </div>
+        </div>
+
+        <div class="collapse" id="bib-text-dres">
+          <div class="card card-body z-depth-0">
+            <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+              @inproceedings{teleki26_dres,<br>
+                title     = {Conversational Speech Reveals Structural Robustness Failures in SpeechLLM Backbones},<br>
+                author    = {Maria Teleki and Sai Janjur and Haoran Liu and Oliver Grabner and Ketan Verma and Thomas Docog and Xiangjue Dong and Lingfeng Shi and Cong Wang and Stephanie Birkelbach and Jason Kim and Yin Zhang and James Caverlee},<br>
+                year      = {2025},<br>
+              }
+            </code>
+          </div>
+        </div>
+  </article>
+  <h2 class="pub-year" data-year="2025">2025</h2>
+  <article class="pub-item" id="pub-4" data-year="2025" data-type="conference" data-role="first" data-topics="disfluency">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><button class="p-tag p-topic" data-topic="disfluency">Disfluency &amp; Paralinguistics</button></div>
+    <p class="pub-title">I want a horror -- comedy -- movie: Slips-of-the-Tongue Impact Conversational Recommender System Performance</p>
+    <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Lingfeng Shi, Chengkai Liu, and James Caverlee</b><br>
+          <a href="https://www.interspeech2025.org/home">INTERSPEECH 2025</a><br>
+
+          <div class="button-cell">
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/HorrorComedy.pdf" role="button">Paper</a>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-7" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-7" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/mariateleki/Syn-WSSE" role="button">GitHub</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/Interspeech25Poster.pdf" role="button">Poster</a>
+          </div>
         
-        <td style="font-size: large;">Masculine Defaults via Gendered Discourse in Podcasts and Large Language Models<br>
-          <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Xiangjue Dong, Haoran Liu, and James Caverlee</b><br>
+          <div class="collapse" id="abstract-text-7">
+            <div class="card card-body z-depth-0" style="font-size: small;">
+              Disfluencies are a characteristic of speech. We focus on the impact of a specific class of disfluency -- whole-word speech substitution errors (WSSE) -- on LLM-based conversational recommender system performance. We develop Syn-WSSE, a psycholinguistically-grounded framework for synthetically creating genre-based WSSE at varying ratios to study their impact on conversational recommender system performance. We find that LLMs are impacted differently: llama and mixtral have improved performance in the presence of these errors, while gemini, gpt-4o, and gpt-4o-mini have deteriorated performance. We hypothesize that this difference in model resiliency is due to differences in the pre- and post-training methods and data, and that the increased performance is due to the introduced genre diversity. Our findings indicate the importance of a careful choice of LLM for these systems, and more broadly, that disfluencies must be carefully designed for as they can have unforeseen impacts. 
+          </div>
+          </div>
+        
+          <div class="collapse" id="bib-text-7">
+            <div class="card card-body z-depth-0">
+              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+                @inproceedings{teleki25_horror,<br>
+                  title     = {{I want a horror -- comedy -- movie: Slips-of-the-Tongue Impact Conversational Recommender System Performance}},<br>
+                  author    = {Maria Teleki and Lingfeng Shi and Chengkai Liu and James Caverlee},<br>
+                  year      = {2025},<br>
+                  booktitle = {INTERSPEECH}<br>
+                }
+              </code>
+            </div>
+          </div>
+  </article>
+  <article class="pub-item" id="pub-5" data-year="2025" data-type="conference" data-role="first" data-topics="bias media">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><button class="p-tag p-topic" data-topic="bias">Bias/Fairness, Personas, &amp; Social Reasoning</button><button class="p-tag p-topic" data-topic="media">Social Media</button></div>
+    <p class="pub-title">Masculine Defaults via Gendered Discourse in Podcasts and Large Language Models</p>
+    <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Xiangjue Dong, Haoran Liu, and James Caverlee</b><br>
           <a href="https://www.icwsm.org/2025/index.html">ICWSM 2025</a> <i class="presented-at">Presented at <a href="https://www.ic2s2-2025.org">IC2S2 (Oral)</a></i>, <i class="presented-at"><a href="https://sites.google.com/view/sicon2025?pli=1">SICon@ACL</a></i><br>
 
           <div class="button-cell">
@@ -735,96 +994,12 @@
               </code>
             </div>
           </div>
-        </td>
-        </tr>
-<tr id="pub-4" data-stage="asr downstream">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/ConvRec2.png">
-        </td>
-        
-        <td style="font-size: large;">I want a horror -- comedy -- movie: Slips-of-the-Tongue Impact Conversational Recommender System Performance<br>
-          <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Lingfeng Shi, Chengkai Liu, and James Caverlee</b><br>
-          <a href="https://www.interspeech2025.org/home">INTERSPEECH 2025</a><br>
-
-          <div class="button-cell">
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/HorrorComedy.pdf" role="button">Paper</a>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-7" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-7" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/mariateleki/Syn-WSSE" role="button">GitHub</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/Interspeech25Poster.pdf" role="button">Poster</a>
-          </div>
-        
-          <div class="collapse" id="abstract-text-7">
-            <div class="card card-body z-depth-0" style="font-size: small;">
-              Disfluencies are a characteristic of speech. We focus on the impact of a specific class of disfluency -- whole-word speech substitution errors (WSSE) -- on LLM-based conversational recommender system performance. We develop Syn-WSSE, a psycholinguistically-grounded framework for synthetically creating genre-based WSSE at varying ratios to study their impact on conversational recommender system performance. We find that LLMs are impacted differently: llama and mixtral have improved performance in the presence of these errors, while gemini, gpt-4o, and gpt-4o-mini have deteriorated performance. We hypothesize that this difference in model resiliency is due to differences in the pre- and post-training methods and data, and that the increased performance is due to the introduced genre diversity. Our findings indicate the importance of a careful choice of LLM for these systems, and more broadly, that disfluencies must be carefully designed for as they can have unforeseen impacts. 
-          </div>
-          </div>
-        
-          <div class="collapse" id="bib-text-7">
-            <div class="card card-body z-depth-0">
-              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-                @inproceedings{teleki25_horror,<br>
-                  title     = {{I want a horror -- comedy -- movie: Slips-of-the-Tongue Impact Conversational Recommender System Performance}},<br>
-                  author    = {Maria Teleki and Lingfeng Shi and Chengkai Liu and James Caverlee},<br>
-                  year      = {2025},<br>
-                  booktitle = {INTERSPEECH}<br>
-                }
-              </code>
-            </div>
-          </div>
-        </td>
-        </tr>
-  </table>
-  <p class="pub-group-head">2024</p>
-  <table class="table table-borderless table-sm">
-<tr id="pub-8" data-stage="asr">
-      <td style="width: 35%; vertical-align: top;">
-        <img class="preview rounded z-depth-0" width="95%" src="./img/interspeech_diagram.png">
-      </td>
-
-      <td class="button-cell" style="font-size: large;">Comparing ASR Systems in the Context of Speech Disfluencies<br>
-        <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Xiangjue Dong, Soohwan Kim, and James Caverlee</b><br>
-        <a href="https://interspeech2024.org/">INTERSPEECH 2024</a><br>
-
-        <div class="button-cell">
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.isca-archive.org/interspeech_2024/teleki24_interspeech.pdf" role="button">Paper</a>
-          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-5" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-5" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/mariateleki/Comparing-ASR-Systems" role="button">Code</a>
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.comparing-asr-systems.com" role="button">Project Website</a>
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/Resized-Interspeech-2024-Poster.pdf" role="button">Poster</a> 
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.isca-archive.org/interspeech_2024/teleki24_interspeech.html" role="button">ISCA Archive Link</a>
-          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_interspeech2024-speechprocessing-conversationalai-activity-7429719057437962240-21hk?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button">LinkedIn Explainer</a>
-        </div>
-
-        <div class="collapse" id="abstract-text-5">
-          <div class="card card-body z-depth-0" style="font-size: small;">
-            In this work, we evaluate the disfluency capabilities of two automatic speech recognition systems -- Google ASR and WhisperX -- through a study of 10 human-annotated podcast episodes and a larger set of 82,601 podcast episodes. We employ a state-of-the-art disfluency annotation model to perform a fine-grained analysis of the disfluencies in both the scripted and non-scripted podcasts. We find, on the set of 10 podcasts, that while WhisperX overall tends to perform better, Google ASR outperforms in WIL and BLEU scores for non-scripted podcasts. We also find that Google ASR's transcripts tend to contain closer to the ground truth number of edited-type disfluent nodes, while WhisperX's transcripts are closer for interjection-type disfluent nodes. This same pattern is present in the larger set. Our findings have implications for the choice of an ASR model when building a larger system, as the choice should be made depending on the distribution of disfluent nodes present in the data.
-          </div>
-        </div>
-
-        <div class="collapse" id="bib-text-5">
-          <div class="card card-body z-depth-0">
-            <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-              @inproceedings{teleki24_interspeech,<br>
-                title     = {Comparing ASR Systems in the Context of Speech Disfluencies},<br>
-                author    = {Maria Teleki and Xiangjue Dong and Soohwan Kim and James Caverlee},<br>
-                year      = {2024},<br>
-                booktitle = {Interspeech 2024},<br>
-                pages     = {4548--4552},<br>
-                doi       = {10.21437/Interspeech.2024-1270},<br>
-              }
-            </code>
-          </div>
-        </div>
-      </td>
-      </tr>
-<tr id="pub-11" data-stage="llm downstream">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" style="max-width: 80px;" src="./img/DACL.png">
-        </td>
-      <td style="font-size: large;"><span class="ug-first-author-tag">MS 1ST AUTHOR</span>DACL: Disfluency Augmented Curriculum Learning for Fluent Text Generation<br>
-      <b style="font-size: medium;">Rohan Chaudhury, <b><u>Maria Teleki</u></b>, Xiangjue Dong, and James Caverlee</b><br>
+  </article>
+  <h2 class="pub-year" data-year="2024">2024</h2>
+  <article class="pub-item" id="pub-11" data-year="2024" data-type="conference" data-role="ms" data-topics="disfluency storytelling">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><span class="p-tag p-role p-role-ms">Mentee 1st author (MS)</span><button class="p-tag p-topic" data-topic="disfluency">Disfluency &amp; Paralinguistics</button><button class="p-tag p-topic" data-topic="storytelling">Generative Storytelling</button></div>
+    <p class="pub-title">DACL: Disfluency Augmented Curriculum Learning for Fluent Text Generation</p>
+    <b style="font-size: medium;">Rohan Chaudhury, <b><u>Maria Teleki</u></b>, Xiangjue Dong, and James Caverlee</b><br>
       <a href="https://lrec-coling-2024.org/">LREC-COLING 2024</a><br>
 
       <div class="button-cell">
@@ -871,14 +1046,11 @@
           </code>
       </div>
       </div>
-      </td></tr>
-<tr id="pub-12" data-stage="llm">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/survey2.png">
-        </td>
-        
-        <td style="font-size: large;"><span class="preprint-tag">PREPRINT</span>A Survey on LLM Inference-Time Self-Improvement<br>
-          <b style="font-size: medium;">Xiangjue Dong,* <b><u>Maria Teleki</u></b>,* and James Caverlee</b><br>
+  </article>
+  <article class="pub-item" id="pub-12" data-year="2024" data-type="preprint survey" data-role="cofirst" data-topics="bias">
+    <div class="pub-tags"><span class="p-tag p-type p-type-survey">Survey</span><button class="p-tag p-topic" data-topic="bias">Bias/Fairness, Personas, &amp; Social Reasoning</button></div>
+    <p class="pub-title">A Survey on LLM Inference-Time Self-Improvement</p>
+    <b style="font-size: medium;">Xiangjue Dong,* <b><u>Maria Teleki</u></b>,* and James Caverlee</b><br>
           <a href="https://arxiv.org/abs/2412.14352">arXiv 2024</a><br>
           <div style="height:5px;"></div>
           <div class="button-cell">
@@ -907,14 +1079,11 @@
               </code>
             </div>
           </div>
-        </td>
-        </tr>
-<tr id="pub-14" data-stage="downstream">
-        <td style="width: 18%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" style="width: 170px; display: block; margin: -12px auto 0;" src="./img/Quantifying.png">
-        </td>
-        <td style="font-size: large;">Quantifying the Impact of Disfluency on Spoken Content Summarization<br>
-          <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Xiangjue Dong, and James Caverlee</b><br>
+  </article>
+  <article class="pub-item" id="pub-14" data-year="2024" data-type="conference" data-role="first" data-topics="disfluency">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><button class="p-tag p-topic" data-topic="disfluency">Disfluency &amp; Paralinguistics</button></div>
+    <p class="pub-title">Quantifying the Impact of Disfluency on Spoken Content Summarization</p>
+    <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Xiangjue Dong, and James Caverlee</b><br>
           <a href="https://lrec-coling-2024.org/">LREC-COLING 2024</a>
 
           <div class="button-cell">
@@ -960,272 +1129,50 @@
               </code>
             </div>
           </div>
-      </td></tr>
-  </table>
-  <p class="pub-group-head">2022</p>
-  <table class="table table-borderless table-sm">
-<tr id="pub-15" data-stage="downstream">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/taskbot.png">
-        </td>
-        
-        <td style="font-size: large;"><span class="demo-tag">DEMO</span>Howdy Y’all: An Alexa TaskBot<br>
-          <b style="font-size: medium;">Majid Alfifi, Xiangjue Dong, Timo Feldman, Allen Lin, Karthic Madanagopal, Aditya Pethe, <b><u>Maria Teleki</u></b>, Zhuoer Wang, Ziwei Zhu, James Caverlee</b><br>
-          <a href="https://www.amazon.science/alexa-prize/proceedings/howdy-yall-an-alexa-taskbot">Alexa Prize TaskBot Challenge Proceedings 2022</a><br>
+  </article>
+  <article class="pub-item" id="pub-8" data-year="2024" data-type="conference" data-role="first" data-topics="asr disfluency">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><button class="p-tag p-topic" data-topic="asr">ASR&rarr;LLM&rarr;STT &amp; SpeechLLMs</button><button class="p-tag p-topic" data-topic="disfluency">Disfluency &amp; Paralinguistics</button></div>
+    <p class="pub-title">Comparing ASR Systems in the Context of Speech Disfluencies</p>
+    <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Xiangjue Dong, Soohwan Kim, and James Caverlee</b><br>
+        <a href="https://interspeech2024.org/">INTERSPEECH 2024</a><br>
 
-          <div class="button-cell">
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/howdy-yall-paper.pdf" role="button">Paper</a>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-1" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-1" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.amazon.science/academic-engagements/ten-university-teams-selected-to-participate-in-alexa-prize-taskbot-challenge" role="button">Amazon Science Link</a>
-          </div>
+        <div class="button-cell">
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.isca-archive.org/interspeech_2024/teleki24_interspeech.pdf" role="button">Paper</a>
+          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-5" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+          <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-5" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/mariateleki/Comparing-ASR-Systems" role="button">Code</a>
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.comparing-asr-systems.com" role="button">Project Website</a>
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/Resized-Interspeech-2024-Poster.pdf" role="button">Poster</a> 
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.isca-archive.org/interspeech_2024/teleki24_interspeech.html" role="button">ISCA Archive Link</a>
+          <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_interspeech2024-speechprocessing-conversationalai-activity-7429719057437962240-21hk?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button">LinkedIn Explainer</a>
+        </div>
 
-          <div class="collapse" id="abstract-text-1">
-            <div class="card card-body z-depth-0" style="font-size: small;">
-              In this paper, we present Howdy Y’all, a multi-modal task-oriented dialogue agent developed for the 2021-2022 Alexa Prize TaskBot competition. Our design principles guiding Howdy Y’all aim for high user satisfaction through friendly and trustworthy encounters, minimization of negative conversation edge cases, and wide coverage over many tasks. Hence, Howdy Y’all is built upon a rapid prototyping platform to enable fast experimentation and powered by four key innovations to enable this vision: (i) First, it combines a rules, phonetic matching, and a transformer-based approach for robust intent understanding. (ii) Second, to accurately elicit user preferences and guide users to the right task, Howdy Y’all is powered by a contrastive learning search framework over sentence embeddings and a conversational recommender for eliciting preferences. (iii) Third, to support a variety of user question types, it introduces a new data augmentation method for question generation and a self-supervised answer selection approach for improving question answering. (iv) Finally, to help motivate our users and keep them engaged, we design an emotional conversation tracker that provides empathetic responses to keep users engaged and a monitor of conversation quality.
-            </div>
+        <div class="collapse" id="abstract-text-5">
+          <div class="card card-body z-depth-0" style="font-size: small;">
+            In this work, we evaluate the disfluency capabilities of two automatic speech recognition systems -- Google ASR and WhisperX -- through a study of 10 human-annotated podcast episodes and a larger set of 82,601 podcast episodes. We employ a state-of-the-art disfluency annotation model to perform a fine-grained analysis of the disfluencies in both the scripted and non-scripted podcasts. We find, on the set of 10 podcasts, that while WhisperX overall tends to perform better, Google ASR outperforms in WIL and BLEU scores for non-scripted podcasts. We also find that Google ASR's transcripts tend to contain closer to the ground truth number of edited-type disfluent nodes, while WhisperX's transcripts are closer for interjection-type disfluent nodes. This same pattern is present in the larger set. Our findings have implications for the choice of an ASR model when building a larger system, as the choice should be made depending on the distribution of disfluent nodes present in the data.
           </div>
-        
-          <div class="collapse" id="bib-text-1">
-            <div class="card card-body z-depth-0">
-              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-                @inproceedings{University2022,<br>
-                  author={Alfifi, Majid and Dong, Xiangjue and Feldman, Timo and Lin, Allen and Madanagopal, Karthic and Pethe, Aditya and Teleki, Maria and Wang, Zhuoer and Zhu, Ziwei and Caverlee, James},<br>
-                  title = {Howdy Y’all: An Alexa TaskBot},<br>
-                  year = {2022},<br>
-                  url = {https://www.amazon.science/alexa-prize/proceedings/howdy-yall-an-alexa-taskbot},<br>
-                  booktitle = {Alexa Prize TaskBot Challenge Proceedings},<br>
-                }
-              </code>
-            </div>
-          </div>
-        </td>
-        </tr>
-  </table>
-</div>
-<h2 class="papers-theme">Education and Governance</h2>
-<div class="pub-list">
-  <p class="pub-group-head">2026</p>
-  <table class="table table-borderless table-sm">
-<tr id="oth-2">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/ACAI1.png">
-        </td>
+        </div>
 
-        <td style="font-size: large;">The Due Process Deficit: Auditing AI Governance in U.S. Higher Education<br>
-          <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Anna Seo Gyeong Choi<sup>*</sup>, Anne Duray<sup>*</sup>, Haoran Liu, Junyan Zhang, Xiangjue Dong, Dilma Da Silva, Allison Koenecke<sup>†</sup>, James Caverlee<sup>†</sup></b><br>
-          <i class="collab-line" style="font-size: medium;">Collaboration w/ Cornell University, AAAS Science and Technology Policy Fellow</i><br>
-          <a href="https://facctconference.org/2026/">FAccT 2026</a> <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2 (Oral)</a></i><br>
-
-          <div class="button-cell">
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/FAccT_26_ACAI.pdf" role="button">Paper</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://acai-us79.org/" role="button" target="_blank">ACAI-US79.ORG</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/FAccT26-TheDueProcessDeficit.pdf" role="button" target="_blank">Slides</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/ic2s2_26_ACAI.pdf" role="button">IC2S2 Abstract</a>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-acai" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-acai" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+        <div class="collapse" id="bib-text-5">
+          <div class="card card-body z-depth-0">
+            <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+              @inproceedings{teleki24_interspeech,<br>
+                title     = {Comparing ASR Systems in the Context of Speech Disfluencies},<br>
+                author    = {Maria Teleki and Xiangjue Dong and Soohwan Kim and James Caverlee},<br>
+                year      = {2024},<br>
+                booktitle = {Interspeech 2024},<br>
+                pages     = {4548--4552},<br>
+                doi       = {10.21437/Interspeech.2024-1270},<br>
+              }
+            </code>
           </div>
-
-          <div class="collapse" id="abstract-text-acai">
-            <div class="card card-body z-depth-0" style="font-size: small;">
-              U.S. universities have met artificial intelligence with policy -- revised honor codes, AI use guidelines, and detection tools to enforce them -- but the procedural infrastructure that would let affected parties understand, contest, and seek redress for AI-related decisions has not kept pace. We present ACAI-US79, an institutional audit of AI governance across 79 U.S. universities spanning R1, R2, and teaching-focused institutions, and ACAI, the Academic AI Capacity Index: an interpretable measure of the public legibility of governance structures that allocate authority and accountability. Unlike prior audits focused on pedagogical guidance at elite or R1-only samples, ACAI shifts the analytic frame to procedural accountability, evaluating four domains — policy clarity, faculty support, feedback mechanisms, and AI detection tool governance — through time-bounded review of institutionally authoritative materials. We find that governance capacity is systematically concentrated in rule articulation while mechanisms for participation, feedback, and procedural constraint are underdeveloped, and that AI research intensity is largely uncorrelated with AI governance capacity -- i.e., we find that technical leadership does not translate into procedural accountability. We further show that LLM-based audits produce unstable institutional rankings, demonstrating the continued necessity of human judgment in high-stakes audit contexts. We release the dataset, audit instrument, and public website at acai-us79.org to support transparency, critique, and institutional self-reflection, laying empirical groundwork for accountable AI governance in higher education.
-            </div>
-          </div>
-
-          <div class="collapse" id="bib-text-acai">
-            <div class="card card-body z-depth-0">
-              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-                @inproceedings{teleki26_acai,<br>
-                  title     = {The Due Process Deficit: Auditing AI Governance in U.S. Higher Education},<br>
-                  author    = {Maria Teleki and Anna Seo Gyeong Choi and Anne Duray and Haoran Liu and Junyan Zhang and Xiangjue Dong and Dilma Da Silva and James Caverlee and Allison Koenecke},<br>
-                  year      = {2026},<br>
-                  booktitle = {ACM FAccT 2026}<br>
-                }
-              </code>
-            </div>
-          </div>
-        </td>
-      </tr>
-<tr id="oth-9">
-            <td style="width: 35%; vertical-align: top;"><img class="preview rounded z-depth-0" width="90%" src="./img/aiintheloop2.png" style="margin-top: 12px;"></td>
-            <td style="font-size: large;"><span class="demo-tag">DEMO</span><span class="pub-title-sm">AI in the Loop: A Multimodal Assistant for Real-Time Lecture Comprehension</span><br>
-              <b style="font-size: medium;">Amanda Lacy, <b><u>Maria Teleki</u></b>, Esau Hutcherson, Jobin Varughese, Jun Kwon, Frank Shipman, Tracy Hammond</b><br>
-              <i class="collab-line" style="font-size: medium;">Collaboration w/ Texas A&amp;M University Center for Teaching Excellence &amp; Office of the Provost</i><br>
-              <a href="https://learningatscale.acm.org/las2026/">L@S 2026</a><br>
-              <div class="button-cell">
-                <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/L_S_Demo_AIinTheLoop.pdf" role="button">Paper</a>
-                <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-aiintheloop" aria-expanded="false" aria-controls="abstract-aiintheloop">Abstract</button>
-                <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-aiintheloop" aria-expanded="false" aria-controls="bib-aiintheloop">Bib</button>
-                <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_ai-in-the-loop-a-multimodal-assistant-for-activity-7460236175551791105-4aGS?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button">LinkedIn Explainer</a>
-              </div>
-              <div class="collapse" id="abstract-aiintheloop">
-                <div class="card card-body z-depth-0" style="font-size: small;">
-                  Synchronous learning environments often present a bandwidth problem where high-density visual and auditory information is lost due to fast-paced delivery or inaccessible presentation methods. We present AI in the Loop, a multimodal assistant that supports real-time lecture comprehension by integrating live speech recognition, slide content extraction, and an LLM-powered question answering interface. The system allows students to query lecture content in natural language during class, receiving contextually grounded responses drawn from both spoken audio and displayed slides. Our demo showcases the system in a live classroom setting, highlighting its potential to reduce cognitive load and support diverse learners.
-                </div>
-              </div>
-              <div class="collapse" id="bib-aiintheloop">
-                <div class="card card-body z-depth-0">
-                  <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-                    @inproceedings{lacy-etal-2026-aiintheloop,<br>
-                      title = "{AI} in the Loop: A Multimodal Assistant for Real-Time Lecture Comprehension",<br>
-                      author = "Lacy, Amanda and<br>
-                        Teleki, Maria and<br>
-                        Hutcherson, Esau and<br>
-                        Varughese, Jobin and<br>
-                        Kwon, Jun and<br>
-                        Shipman, Frank and<br>
-                        Hammond, Tracy",<br>
-                      booktitle = "Proceedings of the Thirteenth ACM Conference on Learning at Scale",<br>
-                      year = "2026",<br>
-                    }
-                  </code>
-                </div>
-              </div>
-            </td>
-          </tr>
-<tr id="oth-1">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/prompthelper2.png">
-        </td>
-
-        <td style="font-size: large;"><span class="poster-tag">POSTER</span><span class="ug-first-author-tag">UG 1ST AUTHOR</span>PromptHelper: A Prompt Recommender System for Encouraging Creativity in AI Chatbot Interactions<br>
-          <b style="font-size: medium;">Jason Kim, <b><u>Maria Teleki</u></b>, James Caverlee</b><br>
-          <a href="https://chi2026.acm.org/">CHI 2026</a><br>
-
-          <div class="button-cell">
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://arxiv.org/pdf/2601.15575" role="button">Paper</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/Jason-PromptHelper-Poster.pdf" role="button">Poster</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/ic2s2_26_PromptHelper.pdf" role="button">IC2S2 Abstract</a>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-ID-013k" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-ID-013k" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://anonymous.4open.science/r/Prompt_Recommender-6B80/README.md" role="button">GitHub</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.linkedin.com/posts/mariateleki_openai-chatgpt-gemini-activity-7420500488133206016-jOpq?utm_source=share&utm_medium=member_desktop&rcm=ACoAABPV8zcBXmoSZA9H1RIrbNpiTZ3iaQLlIE0" role="button">LinkedIn Explainer</a>
-          </div>
-
-          <div class="collapse" id="abstract-text-ID-013k">
-            <div class="card card-body z-depth-0" style="font-size: small;">
-              Prompting is central to interaction with AI systems, yet many users struggle to explore alternative directions, articulate creative intent, or understand how variations in prompts shape model outputs. We introduce prompt recommender systems (PRS) as an interaction approach that supports exploration, suggesting contextually relevant follow-up prompts. We present PromptHelper, a PRS prototype integrated into an AI chatbot that surfaces semantically diverse prompt suggestions while users work on real writing tasks. We evaluate PromptHelper in a 2x2 fully within-subjects study (N=32) across creative and academic writing tasks. Results show that PromptHelper significantly increases users' perceived exploration and expressiveness without increasing cognitive workload. Qualitative findings illustrate how prompt recommendations help users branch into new directions, overcome uncertainty about what to ask next, and better articulate their intent. We discuss implications for designing AI interfaces that scaffold exploratory interaction while preserving user agency, and release open-source resources to support research on prompt recommendation.
-          </div>
-          </div>
-
-          <div class="collapse" id="bib-text-ID-013k">
-            <div class="card card-body z-depth-0">
-              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-                @inproceedings{kim26_prompthelper,<br>
-                  title     = {{PromptHelper: A Prompt Recommender System for Encouraging Creativity in AI Chatbot Interactions}},<br>
-                  author    = {Jason Kim and Maria Teleki and James Caverlee},<br>
-                  year      = {2026},<br>
-                  booktitle = {arXiv}<br>
-                }
-              </code>
-            </div>
-          </div>
-        </td>
-        </tr>
-<tr id="oth-3">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/behavioral-traces-fig.png">
-        </td>
-        <td style="font-size: large;"><span class="preprint-tag">PREPRINT</span><span class="pub-title-sm">When Behavioral Traces Mislead: Evaluating Evidence Adequacy in Learning Analytics</span><br>
-          <b style="font-size: medium;">Junhyeon Kwon, Jobin Varughese, <b><u>Maria Teleki</u></b>, Mohsen Dorodchi</b><br>
-          <i class="collab-line" style="font-size: medium;">Collaboration w/ UNC Charlotte</i><br>
-          <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2 (Oral)</a></i><br>
-          <div style="height:5px;"></div>
-          <div class="button-cell">
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-behavioral-traces" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/ic2s2_26_BehavioralTraces.pdf" role="button">IC2S2 Abstract</a>
-          </div>
-
-          <div class="collapse" id="abstract-text-behavioral-traces">
-            <div class="card card-body z-depth-0" style="font-size: small;">
-              The transition from high school to college requires students to shift from externally guided behaviors to independent self-regulated learning. In large-enrollment computing courses, learning management system data provides scalable traces of how students distribute coursework across a semester. Such temporal behaviors are widely used in learning analytics systems to infer risk and trigger interventions, yet the evidentiary adequacy of these signals remains unclear.
-              We examine whether submission timing patterns meaningfully distinguish learners and whether they support individual-level decisions. We analyze 32,275 assignment submissions from 3,982 students across four introductory computing courses over six semesters. To compare heterogeneous assignments, we introduce the Submission Fraction Index (SFI), a normalized representation of when work is submitted within an available time window.
-              Using semester-long SFI trajectories, we identify recurring pacing profiles---consistent-early, gradual-early, gradual-late, and consistent-late---and evaluate their relationship to academic outcomes. Earlier and more organized pacing corresponds to moderately higher grades at the group level; however, outcome distributions substantially overlap across profiles. Predictive models trained on submission timing explain little individual performance variance (R² ≈ 0.05) indicating limited diagnostic power.
-              These findings show that temporal behavior differentiates strategies but weakly identifies individual learning needs. When multiple pacing patterns lead to similar outcomes, behavioral traces alone cannot justify fine-grained intervention decisions.
-              Our results suggest that learning analytics systems should align intervention granularity with measurement reliability, using temporal pacing information to scaffold planning and awareness. This work reframes common analytics practices by emphasizing evidentiary limits in large-scale educational decision-making and highlights the need for context-aware approaches when designing responsible support systems.
-            </div>
-          </div>
-        </td>
-      </tr>
-  </table>
-</div>
-<h2 class="papers-theme">Storytelling</h2>
-<div class="pub-list">
-  <p class="pub-group-head">2026</p>
-  <table class="table table-borderless table-sm">
-<tr id="oth-10">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="95%" src="./img/story-survey.png">
-        </td>
-        
-        <td style="font-size: large;"><span class="co-first-author-tag">CO-1ST AUTHOR</span><span style="font-size: 0.7rem; color: #c0392b; font-weight: 500; display: block; margin-bottom: -5px;">New! Extended Version</span>A Survey on LLMs for Story Generation<br>
-          <b style="font-size: medium;"><b><u>Maria Teleki</u></b>, Xiangjue Dong, Peter Carragher, Vedangi Bengali, Tian Liu, Haoran Liu, Sai Tejas Janjur, Thomas Docog, Stephanie Birkelbach, Oliver Grabner, Cong Wang, Ting Liu, Yin Zhang, Frank Shipman, James Caverlee</b><br>
-          <i class="collab-line" style="font-size: medium;">Collaboration w/ Carnegie Mellon University</i><br>
-          <a href="https://2025.emnlp.org">EMNLP Findings 2025</a> + TIST 2026 (Extended Version)<br>
-
-          <div class="button-cell">
-            <a class="btn btn-sm z-depth-0" style="text-decoration: none; background-color: #fde8e8; color: #922b21; border: 1px solid #e8a8a8;" href="pdf/EXTENDED_A_Survey_on_LLMs_for_Story_Generation.pdf" role="button">Extended Paper</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="pdf/A_Survey_on_LLMs_for_Story_Generation.pdf" role="button">Paper</a>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-8" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-8" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://github.com/mariateleki/Awesome-Story-Generation" role="button">GitHub</a>
-          </div>
-
-          <div class="collapse" id="abstract-text-8">
-            <div class="card card-body z-depth-0" style="font-size: small;">
-              Methods for story generation with Large Language Models (LLMs) have come into the spotlight recently. We create a novel taxonomy of LLMs for story generation consisting of two major paradigms: (i) independent story generation by an LLM, and (ii) author-assistance for story generation -- a collaborative approach with LLMs supporting human authors. We compare existing works based on their methodology, datasets, generated story types, evaluation methods, and LLM usage. With a comprehensive survey, we identify potential directions for future work. 
-          </div>
-          </div>
-        
-          <div class="collapse" id="bib-text-8">
-            <div class="card card-body z-depth-0">
-              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-                @inproceedings{teleki25_survey,<br>
-                  title     = {{A Survey on LLMs for Story Generation}},<br>
-                  author    = {Maria Teleki and Vedangi Bengali and Xiangjue Dong and Sai Tejas Janjur and Haoran Liu and Tian Liu and Cong Wang and Ting Liu and Yin Zhang and Frank Shipman and James Caverlee},<br>
-                  year      = {2025},<br>
-                  booktitle = {EMNLP Findings}<br>
-                }
-              </code>
-            </div>
-          </div>
-        </td>
-        </tr>
-<tr id="oth-7">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="90%" src="./img/dayo-bias-plot.png">
-        </td>
-        <td style="font-size: large;"><span id="dayo-demo" class="short-tag">SHORT</span><span class="ug-first-author-tag">UG 1ST AUTHOR</span><span class="preprint-tag">PREPRINT</span><span class="pub-title-sm">Detecting and Mitigating Demographic Bias in LLM-Based Resume Evaluation</span><br>
-          <b style="font-size: medium;">Oluwadayo Bamgbelu, <b><u>Maria Teleki</u></b>*, Xiangjue Dong*, James Caverlee</b><br>
-          <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2</a></i><br>
-          <div style="height:5px;"></div>
-          <div class="button-cell">
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-resumebias" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-          </div>
-
-          <div class="collapse" id="bib-text-resumebias">
-            <div class="card card-body z-depth-0">
-              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-                @misc{bamgbelu_resume_bias_llm,<br>
-                  title  = {Detecting and Mitigating Demographic Bias in LLM-Based Resume Evaluation},<br>
-                  author = {Oluwadayo Bamgbelu and Maria Teleki and Xiangjue Dong and James Caverlee},<br>
-                  note   = {Short paper / work in progress}<br>
-                }
-              </code>
-            </div>
-          </div>
-        </td>
-      </tr>
-  </table>
-  <p class="pub-group-head">2023</p>
-  <table class="table table-borderless table-sm">
-<tr id="oth-4">
-        <td style="width: 35%; vertical-align: top;">
-          <img class="preview rounded z-depth-0" width="90%" src="./img/diagram3.png">
-        </td>
-
-        <td style="font-size: large;">Co2PT: Mitigating Bias in Pre-trained Language Models through Counterfactual Contrastive Prompt Tuning<br>
-          <b style="font-size: medium;">Xiangjue Dong, Ziwei Zhu, Zhuoer Wang, <b><u>Maria Teleki</u></b>, and James Caverlee</b><br>
+        </div>
+  </article>
+  <h2 class="pub-year" data-year="2023">2023</h2>
+  <article class="pub-item" id="oth-4" data-year="2023" data-type="conference" data-role="" data-topics="bias">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><button class="p-tag p-topic" data-topic="bias">Bias/Fairness, Personas, &amp; Social Reasoning</button></div>
+    <p class="pub-title">Co2PT: Mitigating Bias in Pre-trained Language Models through Counterfactual Contrastive Prompt Tuning</p>
+    <b style="font-size: medium;">Xiangjue Dong, Ziwei Zhu, Zhuoer Wang, <b><u>Maria Teleki</u></b>, and James Caverlee</b><br>
           <i class="collab-line" style="font-size: medium;">Collaboration w/ George Mason University</i><br>
           <a href="https://2023.emnlp.org/program/">EMNLP Findings 2023</a><br>
 
@@ -1270,10 +1217,42 @@
               </code>
             </div>
           </div>
-        </td>
-        </tr>
-  </table>
-</div>
+  </article>
+  <h2 class="pub-year" data-year="2022">2022</h2>
+  <article class="pub-item" id="pub-15" data-year="2022" data-type="workshop" data-role="" data-topics="asr">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Workshop</span><button class="p-tag p-topic" data-topic="asr">ASR&rarr;LLM&rarr;STT &amp; SpeechLLMs</button></div>
+    <p class="pub-title">Howdy Y’all: An Alexa TaskBot</p>
+    <b style="font-size: medium;">Majid Alfifi, Xiangjue Dong, Timo Feldman, Allen Lin, Karthic Madanagopal, Aditya Pethe, <b><u>Maria Teleki</u></b>, Zhuoer Wang, Ziwei Zhu, James Caverlee</b><br>
+          <a href="https://www.amazon.science/alexa-prize/proceedings/howdy-yall-an-alexa-taskbot">Alexa Prize TaskBot Challenge Proceedings 2022</a><br>
+
+          <div class="button-cell">
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/howdy-yall-paper.pdf" role="button">Paper</a>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-1" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-1" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://www.amazon.science/academic-engagements/ten-university-teams-selected-to-participate-in-alexa-prize-taskbot-challenge" role="button">Amazon Science Link</a>
+          </div>
+
+          <div class="collapse" id="abstract-text-1">
+            <div class="card card-body z-depth-0" style="font-size: small;">
+              In this paper, we present Howdy Y’all, a multi-modal task-oriented dialogue agent developed for the 2021-2022 Alexa Prize TaskBot competition. Our design principles guiding Howdy Y’all aim for high user satisfaction through friendly and trustworthy encounters, minimization of negative conversation edge cases, and wide coverage over many tasks. Hence, Howdy Y’all is built upon a rapid prototyping platform to enable fast experimentation and powered by four key innovations to enable this vision: (i) First, it combines a rules, phonetic matching, and a transformer-based approach for robust intent understanding. (ii) Second, to accurately elicit user preferences and guide users to the right task, Howdy Y’all is powered by a contrastive learning search framework over sentence embeddings and a conversational recommender for eliciting preferences. (iii) Third, to support a variety of user question types, it introduces a new data augmentation method for question generation and a self-supervised answer selection approach for improving question answering. (iv) Finally, to help motivate our users and keep them engaged, we design an emotional conversation tracker that provides empathetic responses to keep users engaged and a monitor of conversation quality.
+            </div>
+          </div>
+        
+          <div class="collapse" id="bib-text-1">
+            <div class="card card-body z-depth-0">
+              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+                @inproceedings{University2022,<br>
+                  author={Alfifi, Majid and Dong, Xiangjue and Feldman, Timo and Lin, Allen and Madanagopal, Karthic and Pethe, Aditya and Teleki, Maria and Wang, Zhuoer and Zhu, Ziwei and Caverlee, James},<br>
+                  title = {Howdy Y’all: An Alexa TaskBot},<br>
+                  year = {2022},<br>
+                  url = {https://www.amazon.science/alexa-prize/proceedings/howdy-yall-an-alexa-taskbot},<br>
+                  booktitle = {Alexa Prize TaskBot Challenge Proceedings},<br>
+                }
+              </code>
+            </div>
+          </div>
+  </article>
+  <p class="f-empty" id="f-empty" hidden>No papers match these filters.</p>
 
   <p class="papers-back"><a href="./index.html">&larr; Back to the homepage</a></p>
 
@@ -1385,6 +1364,85 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     }
   });
+})();
+</script>
+
+<script>
+(function () {
+  var items  = Array.prototype.slice.call(document.querySelectorAll(".pub-item"));
+  var heads  = Array.prototype.slice.call(document.querySelectorAll(".pub-year"));
+  var pills  = Array.prototype.slice.call(document.querySelectorAll(".f-pill"));
+  var checks = Array.prototype.slice.call(document.querySelectorAll(".f-check input[data-type]"));
+  var roles  = Array.prototype.slice.call(document.querySelectorAll(".f-check input[data-role]"));
+  var search = document.getElementById("f-search");
+  var count  = document.getElementById("f-count");
+  var clear  = document.getElementById("f-clear");
+  var empty  = document.getElementById("f-empty");
+  if (!items.length) return;
+
+  // searchable text is cached once: titles, authors, venues and the abstract
+  items.forEach(function (el) { el.dataset.text = el.textContent.toLowerCase(); });
+
+  var topic = "all";
+
+  function apply() {
+    var q     = search.value.trim().toLowerCase();
+    var types = checks.filter(function (c) { return c.checked; })
+                      .map(function (c) { return c.dataset.type; });
+    var rsel  = roles.filter(function (c) { return c.checked; })
+                     .map(function (c) { return c.dataset.role; });
+    var shown = 0;
+
+    items.forEach(function (el) {
+      var ok = (topic === "all" || el.dataset.topics.split(" ").indexOf(topic) !== -1)
+            && (!types.length || el.dataset.type.split(" ").some(function (t) {
+                 return types.indexOf(t) !== -1; }))
+            && (!rsel.length  || rsel.indexOf(el.dataset.role)  !== -1)
+            && (!q || el.dataset.text.indexOf(q) !== -1);
+      el.hidden = !ok;
+      if (ok) shown++;
+    });
+
+    // a year heading only shows when something under it survived
+    heads.forEach(function (h) {
+      h.hidden = !items.some(function (el) {
+        return el.dataset.year === h.dataset.year && !el.hidden;
+      });
+    });
+
+    count.textContent = shown + (shown === 1 ? " paper" : " papers");
+    empty.hidden = shown !== 0;
+    var dirty = topic !== "all" || types.length || rsel.length || q;
+    clear.hidden = !dirty;
+  }
+
+  function setTopic(next) {
+    topic = next;
+    pills.forEach(function (p) { p.classList.toggle("is-on", p.dataset.topic === topic); });
+    apply();
+  }
+
+  pills.forEach(function (p) {
+    p.addEventListener("click", function () { setTopic(p.dataset.topic); });
+  });
+  // the tags under a paper double as filters
+  document.querySelectorAll(".p-topic").forEach(function (t) {
+    t.addEventListener("click", function () {
+      setTopic(t.dataset.topic);
+      document.querySelector(".f-bar").scrollIntoView({ block: "start", behavior: "smooth" });
+    });
+  });
+  checks.forEach(function (c) { c.addEventListener("change", apply); });
+  roles.forEach(function (c) { c.addEventListener("change", apply); });
+  search.addEventListener("input", apply);
+  clear.addEventListener("click", function () {
+    search.value = "";
+    checks.forEach(function (c) { c.checked = false; });
+    roles.forEach(function (c) { c.checked = false; });
+    setTopic("all");
+  });
+
+  apply();
 })();
 </script>
 
