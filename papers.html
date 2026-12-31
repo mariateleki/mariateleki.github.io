@@ -374,7 +374,7 @@
     <div class="f-line f-line-search"><input type="search" id="f-search" class="f-search" placeholder="Search titles, authors &amp; venues" aria-label="Search papers"></div>
     <div class="f-pills"><span class="f-label f-label-topic">Topic</span><button class="f-pill is-on" data-topic="all">All <span class="f-n">25</span></button><button class="f-pill" data-topic="disfluency">Disfluency &amp; Paralinguistics <span class="f-n">7</span></button><button class="f-pill" data-topic="asr">ASR&rarr;LLM&rarr;STT &amp; SpeechLLMs <span class="f-n">8</span></button><button class="f-pill" data-topic="bias">Bias/Fairness, Personas, &amp; Social Reasoning <span class="f-n">8</span></button><button class="f-pill" data-topic="media">Social Media <span class="f-n">3</span></button><button class="f-pill" data-topic="governance">AI Governance <span class="f-n">2</span></button><button class="f-pill" data-topic="education">Education <span class="f-n">3</span></button><button class="f-pill" data-topic="storytelling">Generative Storytelling <span class="f-n">2</span></button></div>
     <div class="f-line">
-      <span class="f-label">Type</span><label class="f-check"><input type="checkbox" data-type="preprint"> Preprint <span class="f-n">7</span></label><label class="f-check"><input type="checkbox" data-type="journal"> Journal <span class="f-n">2</span></label><label class="f-check"><input type="checkbox" data-type="conference"> Conference <span class="f-n">13</span></label><label class="f-check"><input type="checkbox" data-type="workshop"> Workshop <span class="f-n">3</span></label>
+      <span class="f-label">Type</span><label class="f-check"><input type="checkbox" data-type="preprint"> Preprint <span class="f-n">6</span></label><label class="f-check"><input type="checkbox" data-type="journal"> Journal <span class="f-n">2</span></label><label class="f-check"><input type="checkbox" data-type="conference"> Conference <span class="f-n">14</span></label><label class="f-check"><input type="checkbox" data-type="workshop"> Workshop <span class="f-n">3</span></label>
       <label class="f-check"><input type="checkbox" data-type="survey"> Survey <span class="f-n">2</span></label><label class="f-check"><input type="checkbox" data-type="position"> Position Paper <span class="f-n">1</span></label>
     </div>
     <div class="f-line f-line-role">
@@ -419,6 +419,40 @@
             </div>
           </div>
   </article>
+<article class="pub-item" id="pub-7" data-year="2027" data-type="conference" data-role="" data-topics="asr bias">
+    <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><button class="p-tag p-topic" data-topic="asr">ASR&rarr;LLM&rarr;STT &amp; SpeechLLMs</button><button class="p-tag p-topic" data-topic="bias">Bias/Fairness, Personas, &amp; Social Reasoning</button></div>
+    <p class="pub-title">Beyond Single Ground Truth: Reference Monism as Epistemic Injustice in ASR Evaluation</p>
+    <b style="font-size: medium;">Anna Seo Gyeong Choi, <b><u>Maria Teleki</u></b>, James Caverlee, Miguel del Rio<sup>†</sup>, Corey Miller<sup>†</sup>, Hoon Choi<sup>†</sup></b><br>
+          <i class="collab-line" style="font-size: medium;">Collaboration w/ Cornell University, RevAI, Kangwon National University</i><br>
+          <a href="https://eigtrust.acm.org/trust2027/">ACM TRUST 2027</a> <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2</a></i><br>
+          <div style="height:5px;"></div>
+          <div class="button-cell">
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://arxiv.org/pdf/2605.07084" role="button">Paper</a>
+            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/2026IC2S2_WERrange.pdf" role="button">IC2S2 Abstract</a>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-werrange" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
+            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-werrange" aria-expanded="false" aria-controls="collapseExample">Bib</button>
+          </div>
+
+          <div class="collapse" id="abstract-text-werrange">
+            <div class="card card-body z-depth-0" style="font-size: small;">
+              Automatic speech recognition (ASR) evaluation compares system output to ground truth transcripts, with Word Error Rate (WER) quantifying the distance between them. But ground truth transcripts are not discovered – they are produced by human annotators following conventions that encode normative assumptions about which speech features matter. Different conventions (verbatim, non-verbatim, legal) produce different transcripts of identical speech and judge the same ASR output differently. This paper argues that reference monism – enforcing a single transcription convention as ground truth – commits epistemic injustice. Speakers with aphasia, whose speech includes clinically meaningful disfluencies, are systematically disadvantaged when evaluated against "clean" references that treat those disfluencies as errors. The harm is not merely differential performance, but that evaluative infrastructure lacks interpretive resources to recognize their contributions as legitimate. We develop a philosophical framework introducing the hermeneutical gap, formalize Epistemic Injustice Distance (EID) to measure reference monism's cost, and demonstrate empirically using AphasiaBank that WER varies depending on which convention defines ground truth. We propose WER-Range: reporting performance across legitimate conventions rather than assuming a single correct answer.
+            </div>
+          </div>
+
+          <div class="collapse" id="bib-text-werrange">
+            <div class="card card-body z-depth-0">
+              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
+                @inproceedings{range-wer,<br>
+                  title     = {Beyond Single Ground Truth: Reference Monism as Epistemic Injustice in ASR Evaluation},<br>
+                  author    = {Anna Seo Gyeong Choi and Maria Teleki and James Caverlee and Miguel del Rio and Corey Miller and Hoon Choi},<br>
+                  year      = {2026},<br>
+                  booktitle = {ACM TRUST}<br>
+                }
+              </code>
+            </div>
+          </div>
+  </article>
+
   <h2 class="pub-year" data-year="2026">2026</h2>
   <article class="pub-item" id="oth-1" data-year="2026" data-type="conference" data-role="ug" data-topics="education">
     <div class="pub-tags"><span class="p-tag p-type p-type-conference">Conference</span><span class="p-tag p-role p-role-ug">Mentee 1st author (UG)</span><span class="p-tag p-fmt">Poster</span><button class="p-tag p-topic" data-topic="education">Education</button></div>
@@ -857,39 +891,6 @@
             </code>
           </div>
         </div>
-  </article>
-  <article class="pub-item" id="pub-7" data-year="2026" data-type="preprint" data-role="" data-topics="asr bias">
-    <div class="pub-tags"><button class="p-tag p-topic" data-topic="asr">ASR&rarr;LLM&rarr;STT &amp; SpeechLLMs</button><button class="p-tag p-topic" data-topic="bias">Bias/Fairness, Personas, &amp; Social Reasoning</button></div>
-    <p class="pub-title">Beyond Single Ground Truth: Reference Monism as Epistemic Injustice in ASR Evaluation</p>
-    <b style="font-size: medium;">Anna Seo Gyeong Choi, <b><u>Maria Teleki</u></b>, James Caverlee, Miguel del Rio<sup>†</sup>, Corey Miller<sup>†</sup>, Hoon Choi<sup>†</sup></b><br>
-          <i class="collab-line" style="font-size: medium;">Collaboration w/ Cornell University, RevAI, Kangwon National University</i><br>
-          <i class="presented-at">Presented at <a href="https://ic2s2-2026.org/">IC2S2</a></i><br>
-          <div style="height:5px;"></div>
-          <div class="button-cell">
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="https://arxiv.org/pdf/2605.07084" role="button">Paper</a>
-            <a class="btn btn-light btn-sm z-depth-0 text-dark" style="text-decoration: none;" href="./pdf/2026IC2S2_WERrange.pdf" role="button">IC2S2 Abstract</a>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#abstract-text-werrange" aria-expanded="false" aria-controls="collapseExample">Abstract</button>
-            <button class="btn btn-light btn-sm z-depth-0 text-dark" type="button" data-toggle="collapse" data-target="#bib-text-werrange" aria-expanded="false" aria-controls="collapseExample">Bib</button>
-          </div>
-
-          <div class="collapse" id="abstract-text-werrange">
-            <div class="card card-body z-depth-0" style="font-size: small;">
-              Automatic speech recognition (ASR) evaluation compares system output to ground truth transcripts, with Word Error Rate (WER) quantifying the distance between them. But ground truth transcripts are not discovered – they are produced by human annotators following conventions that encode normative assumptions about which speech features matter. Different conventions (verbatim, non-verbatim, legal) produce different transcripts of identical speech and judge the same ASR output differently. This paper argues that reference monism – enforcing a single transcription convention as ground truth – commits epistemic injustice. Speakers with aphasia, whose speech includes clinically meaningful disfluencies, are systematically disadvantaged when evaluated against "clean" references that treat those disfluencies as errors. The harm is not merely differential performance, but that evaluative infrastructure lacks interpretive resources to recognize their contributions as legitimate. We develop a philosophical framework introducing the hermeneutical gap, formalize Epistemic Injustice Distance (EID) to measure reference monism's cost, and demonstrate empirically using AphasiaBank that WER varies depending on which convention defines ground truth. We propose WER-Range: reporting performance across legitimate conventions rather than assuming a single correct answer.
-            </div>
-          </div>
-
-          <div class="collapse" id="bib-text-werrange">
-            <div class="card card-body z-depth-0">
-              <code class="language-plaintext highlighter-rouge" style="font-size: small;">
-                @inproceedings{range-wer,<br>
-                  title     = {Beyond Single Ground Truth: Reference Monism as Epistemic Injustice in ASR Evaluation},<br>
-                  author    = {Anna Seo Gyeong Choi and Maria Teleki and James Caverlee and Miguel del Rio and Corey Miller and Hoon Choi},<br>
-                  year      = {2026},<br>
-                  booktitle = {Preprint}<br>
-                }
-              </code>
-            </div>
-          </div>
   </article>
   <article class="pub-item" id="pub-9" data-year="2026" data-type="preprint" data-role="first" data-topics="asr disfluency">
     <div class="pub-tags"><button class="p-tag p-topic" data-topic="asr">ASR&rarr;LLM&rarr;STT &amp; SpeechLLMs</button><button class="p-tag p-topic" data-topic="disfluency">Disfluency &amp; Paralinguistics</button></div>
